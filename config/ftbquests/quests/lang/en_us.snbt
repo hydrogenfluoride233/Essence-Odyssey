@@ -1236,7 +1236,7 @@
 	quest.60362BA2A41B4033.quest_desc: [
 		"&oBefore we begin, let us take a look at the world you live in.&r"
 		""
-		"&oThis world is made of six great dimensions. Each of the six is rich in one &l&nprimary aspect&r&o — the &#3EDCFFwater&r&o running through the Overworld, the &#FF5A01fire&r&o burning in the Nether, the &#56C000earth&r&o sleeping beneath the Twilight Forest, the &#FFFF7Eair&r&o echoing across the Aether, the &#626262chaos&r&o unordered in the End, and the &#D8D7F0order&r&o constant in Eternal Starlight.&r"
+		"&oThis world is made of six dimensions. Each of the six is rich in one &l&nprimary aspect&r&o — the &#3EDCFFwater&r&o running through the Overworld, the &#FF5A01fire&r&o burning in the Nether, the &#56C000earth&r&o sleeping beneath the Twilight Forest, the &#FFFF7Eair&r&o echoing across the Aether, the &#626262chaos&r&o unordered in the End, and the &#D8D7F0order&r&o constant in Eternal Starlight.&r"
 		"{@pagebreak}"
 		"&oThese aspects &l&nhave no physical form&r&o; they are carried by &l&naura&r&o. They quietly fill the &l&naura field&r&o of their own dimension, and remain stable there.&r"
 		""
@@ -1582,7 +1582,7 @@
 	quest.7C97F7759738AEA5.quest_desc: [
 		"On this expedition, technology, magic and adventure were never three separate roads."
 		""
-		"Explore the world, and gather the traces the six great dimensions left behind;"
+		"Explore the world, and gather the traces the six dimensions left behind;"
 		"Use magic to turn those traces into materials you can work with;"
 		"Develop technology, and build production lines that turn out every kind of material at scale."
 	]
