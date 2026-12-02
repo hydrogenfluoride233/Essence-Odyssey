@@ -20,13 +20,13 @@ CurseForge page: <https://www.curseforge.com/minecraft/modpacks/essence-odyssey>
 
 ## Story
 
-You are an ordinary person in the world of Minecraft. One day you pick up a note, and the world it describes is not quite the one you know: amethyst reacts to certain things, and the world seems to be responding to something. You don't know why, but you want to know why. So you follow the note.
+You are an ordinary person in the world of Minecraft. One day you pick up a notebook, and the world it describes is not quite the one you know: amethyst reacts to certain things, and the world seems to be responding to something. You don't know why, but you want to know why. So you follow the notebook.
 
 You walk through six dimensions and gather six primary aspects. You find a meteorite. Hidden inside it is a record that belongs to no civilization you know of. You decipher it, and for the first time see how this world works.
 
 Later, you use technology and magic to transform aspects into other forms, mass-produce them, and combine primary aspects into secondary ones. Step by step, you close in on the question you could not understand at first: why is the world responding to you?
 
-No one tells you where to go. You have only a note, and a path you walked for yourself.
+No one tells you where to go. You have only a notebook, and a path you walked for yourself.
 
 ## Gameplay
 
