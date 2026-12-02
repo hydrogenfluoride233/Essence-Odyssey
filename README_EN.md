@@ -12,7 +12,7 @@
 [![Download](https://img.shields.io/badge/CurseForge-download-F16436.svg?logo=curseforge&logoColor=white)](https://www.curseforge.com/minecraft/modpacks/essence-odyssey)
 [![License](https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-lightgrey.svg)](LICENSE)
 
-This is a modpack built around technology, magic, and adventure. Explore six dimensions, unravel the six primary aspects, establish cross-mod production lines, and progress toward the endgame through rituals and automation. Embark on an odyssey across worlds, and seek the origin of the world.
+This is a modpack built on technology, magic, and adventure. On this odyssey across worlds, you will explore six dimensions, unravel the six primary aspects, establish cross-mod production lines, and work your way toward the endgame: seeking the origin of the world.
 
 CurseForge page: <https://www.curseforge.com/minecraft/modpacks/essence-odyssey>
 
@@ -20,11 +20,11 @@ CurseForge page: <https://www.curseforge.com/minecraft/modpacks/essence-odyssey>
 
 ## Story
 
-You are an ordinary person in the world of Minecraft. One day you find a note — the world it describes is not quite the one you know: amethyst shards react to something, and the world seems to be responding. You don't know why. But you want to know why. You follow that note and keep walking.
+You are an ordinary person in the world of Minecraft. One day you pick up a note, and the world it describes is not quite the one you know: amethyst reacts to certain things, and the world seems to be responding to something. You don't know why, but you want to know why. So you follow the note.
 
 You walk through six dimensions and gather six primary aspects. You find a meteorite. Hidden inside it is a record that belongs to no civilization you know of. You decipher it, and for the first time see how this world works.
 
-Later you begin using technology and magic to turn aspects into other forms, mass-producing them, and combining primary aspects into secondary ones — step by step closing in on the question you could not answer at first: why is the world responding to you?
+Later, you use technology and magic to transform aspects into other forms, mass-produce them, and combine primary aspects into secondary ones. Step by step, you close in on the question you could not understand at first: why is the world responding to you?
 
 No one tells you where to go. You have only a note, and a path you walked for yourself.
 
@@ -44,7 +44,7 @@ Aspects start as solid crystals, then become liquid fluids and gaseous quintesse
 
 ### Secondary aspects
 
-Pairing the six primary aspects gives 15 secondary aspects. There is more than one production route, so you can pick the one that fits your tech line (this part is not finished yet).
+The six primary aspects combine in pairs into 15 secondary aspects. Secondary aspects have multiple production routes, and you can choose a production method based on your tech line (not yet complete).
 
 ### Technology, magic and adventure
 
@@ -99,7 +99,7 @@ The developer documents are in Chinese:
 
 | Scope | License |
 |---|---|
-| The modpack and everything under `config/`, `defaultconfigs/`, `data/`, `kubejs/` | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| The modpack and everything under `config/`, `defaultconfigs/` and `kubejs/` | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Original `.js` scripts under `kubejs/` | [MIT](kubejs/LICENSE) |
 | The in-house core mod `Essence Odyssey Core` (`essenceodyssey`) | All Rights Reserved; unmodified binaries may be redistributed with this pack, and release builds are also published on CurseForge; not for use in other modpacks; no public API |
 | Third-party content (mods, community translations, adapted textures) | Their own licenses; see [THIRD-PARTY.md](THIRD-PARTY.md) |

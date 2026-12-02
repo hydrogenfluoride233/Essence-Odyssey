@@ -12,7 +12,7 @@
 [![下载](https://img.shields.io/badge/CurseForge-下载-F16436.svg?logo=curseforge&logoColor=white)](https://www.curseforge.com/minecraft/modpacks/essence-odyssey)
 [![许可](https://img.shields.io/badge/许可-CC_BY--NC--SA_4.0-lightgrey.svg)](LICENSE)
 
-这是一个围绕科技、魔法与冒险构建的整合包。探索六大维度，解析六大元始要素，建立跨模组生产线，并通过仪式与自动化逐步迈向终局。踏上这场跨越世界的远征，寻找世界的本源。
+这是一个以科技、魔法和冒险为主线的整合包。在这场跨越世界的远征中，你将探索六个维度，解析六种元始要素，建立跨模组产线，逐步迈向终局：寻找世界的本源。
 
 CurseForge 项目页：<https://www.curseforge.com/minecraft/modpacks/essence-odyssey>
 
@@ -20,11 +20,11 @@ CurseForge 项目页：<https://www.curseforge.com/minecraft/modpacks/essence-od
 
 ## 故事线
 
-你是方块世界的一个普通人。某天，你发现了一本笔记，里面描述的世界和你熟悉的不太一样——紫水晶会对某些东西有反应，世界似乎在回应着什么。你不知道为什么，但你想知道为什么。你跟着这本笔记走了下去。
+你是方块世界里的一个普通人。某天你捡到一本笔记，笔记里的世界和你熟悉的不太一样：紫水晶会对某些东西起反应，世界好像在回应什么。你不知道为什么，但你想知道为什么。于是你跟着笔记走了下去。
 
-你走过六个维度，收集六种元始要素。你发现了一颗陨石，里面藏着一段不属于任何已知文明的记录。你破译了它，第一次看清这个世界是怎么运转的。
+你走过六个维度，收集了六种元始要素。你发现了一颗陨石，里面藏着一段不属于任何已知文明的记录。你破译了它，第一次看清这个世界是怎么运转的。
 
-后来你开始用科技与魔法把要素转化成不同形态，量产要素，组合元始要素为二级要素，一步步接近那个你最初无法理解的问题——世界为什么在回应你。
+后来，你用科技与魔法把要素转化成其他形态，量产要素，又把元始要素组合为二级要素。你一步步接近那个最初无法理解的问题：世界为什么在回应你。
 
 没有人告诉你该往哪走。你只有一份笔记，和一条你自己走出来的路。
 
@@ -44,7 +44,7 @@ CurseForge 项目页：<https://www.curseforge.com/minecraft/modpacks/essence-od
 
 ### 二级要素
 
-六种元始要素两两组合，得到 15 种二级要素。生产路线不止一条，可以按自己走的科技线选（这部分还没做完）。
+六种元始要素两两组合，共得到 15 种二级要素。二级要素有多种生产路线，你可以根据自己的科技线选择生产方式（尚未完成）。
 
 ### 科技、魔法与冒险
 
@@ -95,7 +95,7 @@ CurseForge 项目页：<https://www.curseforge.com/minecraft/modpacks/essence-od
 
 | 范围 | 许可 |
 |---|---|
-| 整合包本体，以及 `config/`、`defaultconfigs/`、`data/`、`kubejs/` 下的配置、数据、资源与汉化 | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)（署名—非商业性使用—相同方式共享） |
+| 整合包本体，以及 `config/`、`defaultconfigs/`、`kubejs/` 下的配置、数据、资源与汉化 | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)（署名—非商业性使用—相同方式共享） |
 | `kubejs/` 目录下作者原创的 `.js` 脚本 | [MIT](kubejs/LICENSE) |
 | 自研核心模组 `Essence Odyssey Core`（`essenceodyssey`） | All Rights Reserved；允许未修改的二进制随本整合包分发，正式版亦发布在 CurseForge；不用于其它整合包、不提供公共 API |
 | 第三方内容（各模组、社区汉化、他人素材） | 各自原始许可，见 [THIRD-PARTY.md](THIRD-PARTY.md) |
