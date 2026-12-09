@@ -1,13 +1,13 @@
 name = "Aether Charges"
-filename = "aether_charges-neoforge-1.21.1-0.2.0.jar"
+filename = "aether_charges-neoforge-1.21.1-0.2.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "60b7228fe620b66dfc9c3de0f28264726c56b8a0"
+hash = "1120f9dd9a6a79e8974f0da9fe8569e0aed8cc08"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9277350
+file-id = 9968908
 project-id = 1752887

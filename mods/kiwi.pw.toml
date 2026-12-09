@@ -1,13 +1,13 @@
 name = "Kiwi 🥝 (Neo/Forge)"
-filename = "Kiwi-1.21.1-NeoForge-15.8.7.jar"
+filename = "Kiwi-1.21.1-NeoForge-15.8.9.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "d5c1d9f814bf146459f6e5e169c744c3e5bc184e"
+hash = "493b80073c2effffccf35c9e302bf99db9c84a1c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8423062
+file-id = 9975988
 project-id = 303657

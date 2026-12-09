@@ -1,0 +1,13 @@
+name = "Environmental Energy"
+filename = "enviroenergy-neoforge-1.21.1-3.1.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fd883d4571ac5c9e6aca127b0f2368569a801edc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9638807
+project-id = 345798

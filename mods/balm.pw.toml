@@ -1,13 +1,13 @@
 name = "Balm"
-filename = "balm-neoforge-1.21.1-21.0.67.jar"
+filename = "balm-neoforge-1.21.1-21.0.68.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "68c95ca8a6a87d26199d43ff6978bc94949329e3"
+hash = "be8a1146d9d551edb115096c3045711360775fb0"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9406246
+file-id = 10032224
 project-id = 531761

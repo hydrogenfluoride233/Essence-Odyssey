@@ -1,13 +1,13 @@
 name = "Mystical Agradditions"
-filename = "MysticalAgradditions-1.21.1-8.0.15.jar"
+filename = "MysticalAgradditions-1.21.1-8.0.16.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "be6e652de107065342aa3f98945cc5b0b3fa000c"
+hash = "76793f7d086c45fe8860fa85fefa9561e941d4d0"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9041182
+file-id = 10129656
 project-id = 256247

@@ -1,13 +1,13 @@
 name = "Industrial Foregoing"
-filename = "industrialforegoing-1.21-3.6.39.jar"
+filename = "industrialforegoing-1.21-3.6.40.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "a653f5c2b56f51c82d008b473f2b89aeff5747fd"
+hash = "09c02a1bbc87dfce2d3672049a41492dc83cf7b7"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8370717
+file-id = 9917947
 project-id = 266515

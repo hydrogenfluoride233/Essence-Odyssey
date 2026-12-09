@@ -1,13 +1,13 @@
 name = "Construction Sticks"
-filename = "ConstructionSticks-1.21.1-1.5.0.jar"
+filename = "ConstructionSticks-1.21.1-1.5.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "acd28b0d7147f55ec8590cef3d58add764543498"
+hash = "9702e629917670558e4a8fbbd79ae2824c8a1c40"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8763707
+file-id = 10062952
 project-id = 1156098

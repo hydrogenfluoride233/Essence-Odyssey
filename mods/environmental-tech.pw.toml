@@ -1,0 +1,13 @@
+name = "Environmental Tech"
+filename = "envirotech-neoforge-1.21.1-3.3.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3a40778a66b62aec08ce10d2ecc83c085d3d4f4f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9638798
+project-id = 245453

@@ -1,13 +1,13 @@
 name = "Ars Nouveau's Flavors & Delight"
-filename = "arsdelight-2.2.5.jar"
+filename = "arsdelight-2.2.6.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "f4915ccd62442e308b2c0879c3c4ce35b9c59658"
+hash = "54b61d970b9c93ebce05feb464956b4d0532147d"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9075472
+file-id = 10158009
 project-id = 1131668

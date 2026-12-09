@@ -1,13 +1,13 @@
 name = "Eternal Starlight"
-filename = "eternalstarlight-0.9.1+1.21.1+neoforge.jar"
+filename = "eternalstarlight-0.9.2-hotfix-1.21.1-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "5b9235c764787242085de386aaeb02372b1ab03c"
+hash = "5a71d99646b12e3a98423c6fd3ee15400bb27450"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8931080
+file-id = 9932331
 project-id = 1080592

@@ -1,13 +1,13 @@
 name = "Occultism"
-filename = "occultism-1.21.1-neoforge-1.227.0.jar"
+filename = "occultism-1.21.1-neoforge-1.228.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "ac94231b96a6dcf96bfea789099a59ea11ef25db"
+hash = "fc022b11a2f023b5f217470e0707bf0ef76e8440"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9554025
+file-id = 10080419
 project-id = 361026

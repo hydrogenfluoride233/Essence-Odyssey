@@ -1,13 +1,13 @@
 name = "Applied Flux"
-filename = "AppliedFlux-1.21-2.1.7-neoforge.jar"
+filename = "AppliedFlux-1.21-2.2.0-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "46080cef7d9cbf6d2bf6356d97838df03ff1e40c"
+hash = "4ff3cae54fed34717dc0a9c5244b16406901f136"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9288549
+file-id = 10079596
 project-id = 965012

@@ -1,13 +1,13 @@
 name = "Mystical Agriculture"
-filename = "MysticalAgriculture-1.21.1-8.0.29.jar"
+filename = "MysticalAgriculture-1.21.1-8.0.30.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "4a774506f65899683aa40b92fec972ddcc4fdc4f"
+hash = "2fcfea73ce5a2714eb0fe0ddf1ec0a318cbe4e11"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9291239
+file-id = 10120346
 project-id = 246640

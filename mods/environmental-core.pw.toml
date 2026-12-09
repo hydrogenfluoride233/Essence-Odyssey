@@ -1,0 +1,13 @@
+name = "Environmental Core"
+filename = "envirocore-neoforge-1.21.1-3.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "32ca04b3577a526039685e7ffcdb3354389d3a5f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9638788
+project-id = 345795

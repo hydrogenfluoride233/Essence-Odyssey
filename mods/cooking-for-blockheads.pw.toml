@@ -1,13 +1,13 @@
 name = "Cooking for Blockheads"
-filename = "cookingforblockheads-neoforge-1.21.1-21.1.25.jar"
+filename = "cookingforblockheads-neoforge-1.21.1-21.1.26.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "8e952262d756b67d2fa2060de4a9921bb475658e"
+hash = "8e200c033b37c358b81ba0225181b2871848311a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9647375
+file-id = 10031270
 project-id = 231484

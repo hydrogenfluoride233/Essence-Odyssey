@@ -1,13 +1,13 @@
 name = "JEI_Commands"
-filename = "jei_commands-3.0.11.jar"
+filename = "jei_commands-3.0.49.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "eb11056c586b222cfe9c24051d09a8cf88f3738b"
+hash = "370540bfadde66e3eb208a8a7caaf2d53dee8622"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9803866
+file-id = 10018867
 project-id = 1484423

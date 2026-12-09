@@ -1,0 +1,13 @@
+name = "ValkyrieLib"
+filename = "valkyrielib-neoforge-1.21.1-3.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5b9c18829ce932d70f7f1ce92dbbcfe3e68a959d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9638772
+project-id = 245480

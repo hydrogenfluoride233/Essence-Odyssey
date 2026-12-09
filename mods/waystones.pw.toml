@@ -1,13 +1,13 @@
 name = "Waystones"
-filename = "waystones-neoforge-1.21.1-21.1.47.jar"
+filename = "waystones-neoforge-1.21.1-21.1.48.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "51c3390c2555416979905f9d1b05ebc1a4de29c8"
+hash = "0ae4ae9ae6622e9dfca22cf611f995b0d5468919"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9626089
+file-id = 10031522
 project-id = 245755
