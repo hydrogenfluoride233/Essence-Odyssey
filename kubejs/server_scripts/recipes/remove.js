@@ -166,6 +166,9 @@ ServerEvents.recipes(event=>{
     //entangled
     {id:"entangled:block"},
 
+    //envirocore
+    {id:"envirocore:items/obsidian_plate"},
+
     //eternal_starlight
     {id:"eternal_starlight:alloy/unrealium"},
     {id:"eternal_starlight:thioquartz_block"},

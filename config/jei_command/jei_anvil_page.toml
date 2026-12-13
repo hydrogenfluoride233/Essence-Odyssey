@@ -1,0 +1,4 @@
+# Proxy the original Anvil tab: hide only the recipes the quick reference can show
+# (book enchanting, repair-shaped), leaving every other vanilla anvil recipe visible.
+# true = ON, false = OFF. Takes effect immediately, no restart needed.
+proxy = true

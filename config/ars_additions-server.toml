@@ -12,7 +12,7 @@
 	# Default: 24000
 	# Range: > 1
 	interval = 24000
-	#How far should the ritual chunk-load? (in chunks, 0 = 1x1, 1 = 3x3, 2 = 5x5, 3 = 7x7, 4 = 9x9)
+	#How far should the ritual chunk-load? In chunks (0 = 1x1, 4 = 9x9). The effective radius is capped at 4, including augmentations.
 	# Default: 0
 	# Range: > 0
 	initial_radius = 0
@@ -26,7 +26,7 @@
 	radius_increment_max = 1
 	#Should the ritual require the player who started it to be online?
 	require_online = true
-	#How many rituals should players be able to run?
+	#How many started arcane permanence rituals can each player own across all dimensions? Paused and unpaid rituals count.
 	# Default: 2147483647
 	# Range: > 1
 	max_rituals = 2147483647
@@ -62,3 +62,8 @@
 	# Default: 300
 	# Range: 0 ~ 900
 	effect_duration = 300
+
+[wixie]
+	# Default: 16
+	# Range: 1 ~ 64
+	max_batch_size = 16

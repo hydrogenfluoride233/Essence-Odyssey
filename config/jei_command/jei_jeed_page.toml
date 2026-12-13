@@ -1,0 +1,4 @@
+# Proxy the JEED potion-effect tab: hide JEED's own page and show a compact list
+# (one effect per row, icon + name, description moved into the effect tooltip).
+# true = ON, false = OFF. Takes effect immediately, no restart needed.
+proxy = true

@@ -1,13 +1,13 @@
 name = "Skin Layers 3D"
-filename = "skinlayers3d-neoforge-1.11.4-mc1.21.1.jar"
+filename = "skinlayers3d-neoforge-1.12.0-mc1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "d4864fac231ff3d360e08a82f06553c3f76de8a6"
+hash = "622a10b253360e032aacfc8fef2cab161547b737"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9243656
+file-id = 10172942
 project-id = 521480

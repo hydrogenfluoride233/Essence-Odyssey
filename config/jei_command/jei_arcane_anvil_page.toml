@@ -1,0 +1,20 @@
+# Proxy the original Arcane Anvil tab: hide recipes the quick reference can show.
+# false = OFF, true = ON unless remove_registered is also true.
+# Left click the /jeic row to cycle OFF -> ON -> REMOVE.
+proxy = false
+# REMOVE mode: filter covered recipes before JEI builds its recipe index.
+# Takes effect on the next game start; the current session still uses runtime hiding.
+# Switching back to OFF cannot restore recipes omitted during this session's startup.
+# Requires a client restart to take effect (read only while JEI rebuilds its recipe list).
+remove_registered = false
+# How a query-opened quick reference page marks the queried item.
+# "highlight" = freeze that cell and draw a red slot background under it;
+# "solo" = keep only the queried item. Right click the /jeic row to switch.
+# Only used while the proxy mode is not OFF.
+display_mode = "highlight"
+# Build the mutual-support index (equipment <-> scrolls) for the quick reference page.
+# false stops collecting it entirely: no support page, and those Imbue recipes stay
+# visible on the original tab. Use it as an emergency valve on very large packs;
+# turning the proxy mode off does NOT stop collection.
+# Requires a client restart to take effect (read only while JEI rebuilds its recipe list).
+support_index = true

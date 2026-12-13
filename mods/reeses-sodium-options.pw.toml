@@ -1,14 +1,13 @@
 name = "Reese's Sodium Options"
-filename = "reeses-sodium-options-neoforge-2.2.6-mc1.21.1.jar"
+filename = "reeses-sodium-options-neoforge-2.2.9-mc1.21.1.jar"
 side = "both"
-pin = true
 
 [download]
 hash-format = "sha1"
-hash = "2222aa3ad9aa9688b63f7640a6015467c06691c1"
+hash = "baa73ea3ddfce10072d1a5f6aea91b23aa207e90"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9739754
+file-id = 10158855
 project-id = 511319

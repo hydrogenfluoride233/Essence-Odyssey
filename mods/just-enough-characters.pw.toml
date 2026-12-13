@@ -1,13 +1,13 @@
 name = "Just Enough Characters"
-filename = "jecharacters-1.21.1-neoforge-4.5.30.jar"
+filename = "jecharacters-1.21.1-neoforge-5.0.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "1fcdebfe66b3477c1826948b7458a01bcf3d8930"
+hash = "0020268b1bad34c0da06f8fe4c5bb703da2c3ba0"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9163765
+file-id = 10221762
 project-id = 250702

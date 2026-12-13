@@ -1,0 +1,36 @@
+# Default: 1000
+# Range: > 1
+fire_resistance_charm = 1000
+# Default: 1
+# Range: > 1
+undying_charm = 1
+# Default: 3
+# Range: > 1
+dispel_protection_charm = 3
+# Default: 20
+# Range: > 1
+fall_prevention_charm = 20
+# Default: 1000
+# Range: > 1
+water_breathing_charm = 1000
+# Default: 100
+# Range: > 1
+ender_mask_charm = 100
+# Default: 1
+# Range: > 1
+void_protection_charm = 1
+# Default: 3
+# Range: > 1
+sonic_boom_protection_charm = 3
+# Default: 10
+# Range: > 1
+wither_protection_charm = 10
+# Default: 1000
+# Range: > 1
+golden_charm = 1000
+# Default: 20
+# Range: > 1
+night_vision_charm = 20
+# Default: 1000
+# Range: > 1
+powdered_snow_walk_charm = 1000

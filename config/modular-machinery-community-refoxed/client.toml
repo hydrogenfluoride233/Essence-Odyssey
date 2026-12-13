@@ -25,3 +25,8 @@
 	show_thread_output_icon = true
 	#Show recipe progress below the output icon area in active factory thread elements
 	show_thread_recipe_progress = true
+
+[jei]
+	#Machine recipe layout for pools without an API override; BIG follows GUI scale
+	#Allowed Values: SMALL, MEDIUM, BIG
+	recipe_layout = "MEDIUM"

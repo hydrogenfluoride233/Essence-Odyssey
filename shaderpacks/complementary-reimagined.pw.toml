@@ -1,13 +1,13 @@
 name = "Complementary Shaders - Reimagined"
-filename = "ComplementaryReimagined_r5.10.zip"
+filename = "ComplementaryReimagined_r5.10.1.zip"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "ce5f303920c12f858c6b4c27a521fe7a1ba70aea"
+hash = "7fc947d1e7032616e39d6adf8a7c5e6fc171b807"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9687811
+file-id = 10018745
 project-id = 627557

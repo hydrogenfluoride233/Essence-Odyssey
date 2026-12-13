@@ -1,5 +1,5 @@
 [machine]
-	#Machine execution mode
+	#Legacy setting retained for compatibility. All values use the same controller runtime.
 	#Allowed Values: ASYNC, SEMI_SYNC, SYNC
 	work_mode = "ASYNC"
 
@@ -122,6 +122,8 @@
 	# Default: 163840
 	# Range: 1 ~ 1000000
 	max_blocks_per_operation = 163840
+	#Build the positions that can be supplied when materials are missing
+	allow_partial_build = false
 
 [energy]
 	#Global multiplier on energy consumption

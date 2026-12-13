@@ -1,13 +1,13 @@
 name = "Ars Additions"
-filename = "ars_additions-1.21.1-21.3.0.jar"
+filename = "ars_additions-1.21.1-21.4.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "ce2440b606acb20b79a42bf7c6c24d163c93241f"
+hash = "91f3a22f31e3b2d7e2d01b469ccdee0301b59ea3"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7646325
+file-id = 10258461
 project-id = 974408
