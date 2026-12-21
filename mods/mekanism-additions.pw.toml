@@ -1,13 +1,13 @@
 name = "Mekanism Additions"
-filename = "MekanismAdditions-1.21.1-10.7.19.85.jar"
+filename = "MekanismAdditions-1.21.1-10.7.20.86.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "0934a9f9961a9a1a47ff344762f8eeb0c149d80d"
+hash = "6d4267f953f67c899c2f06e03eb17c65ae79d45e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7904060
+file-id = 10477461
 project-id = 345425

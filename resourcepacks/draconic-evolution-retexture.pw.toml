@@ -1,0 +1,13 @@
+name = "Draconic Evolution retexture"
+filename = "DE-Retexture.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2085fa601c8d5595744ef740c78b4480b262348f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7734028
+project-id = 1481879

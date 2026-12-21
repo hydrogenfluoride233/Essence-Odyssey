@@ -1,13 +1,13 @@
 name = "Chat Animation [Smooth Chat]"
-filename = "chatanimation-neoforge-1.3.5+mc1.21.jar"
+filename = "chatanimation-neoforge-1.3.6-mc1.21.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "e647613d3818d4ff74eb7187ea1fe7a95db3b415"
+hash = "299f68e16b49600c739b9571defb186634a51e9b"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9206398
+file-id = 10304191
 project-id = 892086

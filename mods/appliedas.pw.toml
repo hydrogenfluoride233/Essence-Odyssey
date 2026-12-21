@@ -1,13 +1,13 @@
 name = "Applied AstralSorcery"
-filename = "appliedas-0.5.5.jar"
+filename = "appliedas-0.5.6.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "cefd3e5f7e2fb911fa596df85dd2e6f75fb7b7c5"
+hash = "60a71e8e3fc145a7470a4954a2c5af7b9db2f16e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10167393
+file-id = 10300577
 project-id = 1714316

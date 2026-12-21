@@ -1,13 +1,13 @@
 name = "KubeJS Industrial Foregoing (Neoforge)"
-filename = "kubejsindustrialforegoing-1.21.1-1.0.0-NeoForge.jar"
+filename = "kubejsindustrialforegoing-1.21.1-1.0.1-NeoForge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "9e4b261d06a0f9758950b4dec70eab672177209e"
+hash = "f5c4d850ae3293cd1baef5030ceab6dc9a6e08d8"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8672693
+file-id = 10337759
 project-id = 1657257

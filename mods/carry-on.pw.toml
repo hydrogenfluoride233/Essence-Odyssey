@@ -1,13 +1,13 @@
 name = "Carry On"
-filename = "carryon-neoforge-1.21.1-2.2.6.13.jar"
+filename = "carryon-neoforge-1.21.1-2.2.7.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "2ceb0d9284525b6cb2a214c88cf6511cab91f601"
+hash = "59bc44777b82f72915fa7649e7623f9a64746e17"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8512888
+file-id = 10475015
 project-id = 274259

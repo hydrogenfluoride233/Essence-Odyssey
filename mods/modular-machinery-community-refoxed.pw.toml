@@ -1,13 +1,13 @@
 name = "Modular Machinery: Community Refoxed"
-filename = "mmcr-neoforge-mc1.21.1-0.2.5-dev-3701aae93.jar"
+filename = "mmcr-neoforge-mc1.21.1-0.2.7.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "f5d1d3aa209ae9d31cc94c925ea2fa3e2750f4ae"
+hash = "c5ecfb88f429d97744cbd0bcd3c37843c66d65ef"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10183767
+file-id = 10470729
 project-id = 1654570

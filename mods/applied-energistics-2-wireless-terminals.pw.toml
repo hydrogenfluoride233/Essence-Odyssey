@@ -1,13 +1,13 @@
 name = "Applied Energistics 2 Wireless Terminals"
-filename = "ae2wtlib-19.6.0.jar"
+filename = "ae2wtlib-19.6.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "e5344375bea6de88d12e3e1ccb0318697f1b73c5"
+hash = "2c6950e74b01478d5f208dc97ab851880cb26f52"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10240594
+file-id = 10264445
 project-id = 459929

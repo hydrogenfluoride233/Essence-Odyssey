@@ -1,13 +1,13 @@
 name = "Ars Elemental"
-filename = "ars_elemental-1.21.1-0.7.12.1.jar"
+filename = "ars_elemental-1.21.1-0.7.12.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "adfe386f02b4e09fa495e60f5f96374d9fdef2e0"
+hash = "7197f332e76d325b825734f0598a5908a36eb32d"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10042550
+file-id = 10384458
 project-id = 561470

@@ -1,13 +1,13 @@
 name = "Upgrade Aquatic"
-filename = "upgrade_aquatic-1.21.1-7.0.2.jar"
+filename = "upgrade_aquatic-1.21.1-7.0.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "b60f38a304dd29e6c6caf187d4abb8d1d4a15845"
+hash = "c69db34c087805f68c38980a609b29c088cef7c7"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8892693
+file-id = 10403991
 project-id = 326895

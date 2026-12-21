@@ -1,0 +1,13 @@
+name = "AE2 Draconic Fusion Autocrafter"
+filename = "ae2-draconic-fusion-autocrafter-neoforge-mc1.21.1-0.1.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "117dc79cc9470494f33a36ef015caf20c8eb7bb8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9192314
+project-id = 1521464
