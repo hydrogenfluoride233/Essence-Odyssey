@@ -7979,7 +7979,7 @@ metafile = true
 
 [[files]]
 file = "mods/mekanism-additions.pw.toml"
-hash = "7222b4faa178c0416f8d3cc09cb33cd9adb87a03ea9748819345a7207bb67c1f"
+hash = "2b4ac736dd5ae4268caa1ffcc48d2f1d041a380cfdf9f92fa89962aa6b659563"
 metafile = true
 
 [[files]]
@@ -7989,7 +7989,7 @@ metafile = true
 
 [[files]]
 file = "mods/mekanism-generators.pw.toml"
-hash = "a93430b631df10fcc0719ce56803361c8453ab1b2c64fea9eeb9918e59b48282"
+hash = "3678849a6871b077546a60c85f481f15cdd21f9e20e86f1c1c04c1d77ecdcccd"
 metafile = true
 
 [[files]]
@@ -8009,7 +8009,7 @@ metafile = true
 
 [[files]]
 file = "mods/mekanism-tools.pw.toml"
-hash = "8e5589c77f608fd8a6360b41bc64f3f75df498586aa951ca70fdc7b4b0c99ccf"
+hash = "4f88f1c75d010b504249c0ca95b126ddd929f7d8d2b36aa74b1237f633336fe0"
 metafile = true
 
 [[files]]
@@ -8019,7 +8019,7 @@ metafile = true
 
 [[files]]
 file = "mods/mekanism.pw.toml"
-hash = "0a7fc5490a6007f89e838670f78e322b0fa2b9f825d7a733bf5eaf0ff4f58723"
+hash = "3dd976101183faab81f3019e622ea49aff021b7b36e8d76911473484433825ef"
 metafile = true
 
 [[files]]
