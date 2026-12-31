@@ -41,7 +41,7 @@ menu_background {
   instance_identifier = 5c614fb2-1301-4719-87e6-aa4b19d78b51-1791791487797
   background_type = image
   show_background = false
-  image_path = [source:location]essenceodyssey:textures/gui/title_base.png
+  image_path = [source:location]eocore:textures/gui/main_base.png
   slide = false
   repeat_texture = false
   parallax = false

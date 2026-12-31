@@ -12,7 +12,7 @@
         "kubejs:crystal_perditio"
       ],
       "notes": [
-        "essenceodyssey.world_interaction.perditio_portal"
+        "eocore.world_interaction.perditio_portal"
       ]
     },
     {
@@ -27,7 +27,7 @@
         "actuallyadditions:crystallized_oil"
       ],
       "notes": [
-        "essenceodyssey.world_interaction.crystallized_oil"
+        "eocore.world_interaction.crystallized_oil"
       ]
     },
     {
@@ -42,7 +42,7 @@
         "actuallyadditions:empowered_oil"
       ],
       "notes": [
-        "essenceodyssey.world_interaction.empowered_oil"
+        "eocore.world_interaction.empowered_oil"
       ]
     },
     {
@@ -57,7 +57,7 @@
         "aether:aerogel"
       ],
       "notes": [
-        "essenceodyssey.world_interaction.aerogel"
+        "eocore.world_interaction.aerogel"
       ]
     },
     {
@@ -72,7 +72,7 @@
         "astralsorcery:infused_wood"
       ],
       "notes": [
-        "essenceodyssey.world_interaction.infused_wood"
+        "eocore.world_interaction.infused_wood"
       ]
     },
     {
@@ -87,7 +87,7 @@
         "kubejs:blood_clot"
       ],
       "notes": [
-        "essenceodyssey.world_interaction.blood_clot"
+        "eocore.world_interaction.blood_clot"
       ]
     }
   ]
