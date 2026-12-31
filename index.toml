@@ -5970,7 +5970,7 @@ hash = "13d050d6fef6eb08a0aad8c7cf6480b7cc3d415af67083bf28122c0ca6510752"
 
 [[files]]
 file = "kubejs/client_scripts/recipe_viewer/info_generated.js"
-hash = "f259b2c3bb20e75dbcc4e2bf2681d0f51ca80643e04dac510160e06a9519838f"
+hash = "6f02ab3ef0606249a08964b92298111405160667d2ccd65058c67491fce35153"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -6878,7 +6878,7 @@ hash = "4146659e32469d968195070662c0c64cd623988ec202689e9188fe1fc4df5613"
 
 [[files]]
 file = "kubejs/server_scripts/tooltips.js"
-hash = "4c8255439fd7fda1a4da37f2fe9cf581ff39a30bcdc61cdb94dbb9536c94e2bb"
+hash = "a8688f97e0b59e2c8699b65e516ab4b157fac842c33cdcb545b3aa597102c313"
 
 [[files]]
 file = "kubejs/server_scripts/villagers.js"
