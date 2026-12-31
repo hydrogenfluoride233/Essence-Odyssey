@@ -16,6 +16,10 @@
 		# Range: 0.0 ~ 20000.0
 		experience_per_block: 0.0d
 		
+		# If true, ultimining operations will never mine outside the world border, if one is set
+		# Default: true
+		limit_to_world_border: true
+		
 		# Max amount of blocks that can be ultimined at once
 		# If FTB Ranks is installed, the 'ftbultimine.max_blocks' ranks node can override this
 		# This value can also be modified with the 'ftbultimine:max_blocks_modifier' entity attribute

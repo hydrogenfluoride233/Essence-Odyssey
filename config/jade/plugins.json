@@ -180,6 +180,11 @@
     "camo": true,
     "semiblock": true
   },
+  "kenergyengineering": {
+    "channel_status": true,
+    "pipe_status": true,
+    "pipe_pull": true
+  },
   "apotheosis": {
     "adventure": true
   },

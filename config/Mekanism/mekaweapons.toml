@@ -47,6 +47,14 @@ module_damage_custom = 32
 	base_charge_rate = 350000
 	#Whether Meka-Tana can be enchanted. False by default. Use at your own risk.
 	enchantments = false
+	#Additional cost in Joules of using Meka-Tana with the Fire Aspect Unit active.
+	# Default: 125000
+	# Range: 0 ~ 9223372036854775807
+	fire_aspect_energy_usage = 125000
+	#Additional cost in Joules of using Meka-Tana with the Knockback Unit active.
+	# Default: 125000
+	# Range: 0 ~ 9223372036854775807
+	knockback_energy_usage = 125000
 
 #Meka-Bow Settings
 [meka_bow]
@@ -86,6 +94,57 @@ module_damage_custom = 32
 	base_charge_rate = 350000
 	#Whether Meka-Bow can be enchanted. False by default. Use at your own risk.
 	enchantments = false
+	#Additional cost in Joules of using Meka-Bow with the Punch Unit active, per shot.
+	# Default: 125000
+	# Range: 0 ~ 9223372036854775807
+	punch_energy_usage = 125000
+
+	#Chemical Arrows Unit Settings
+	[meka_bow.chemical_arrows]
+		#Additional cost in Joules of using Meka-Bow with the Chemical Arrows Unit active, per shot.
+		# Default: 125000
+		# Range: 0 ~ 9223372036854775807
+		energy_usage = 125000
+		#Chemical capacity in mB of the tank the Chemical Arrows Unit adds to Meka-Bow.
+		# Default: 2000
+		# Range: 1 ~ 9223372036854775807
+		capacity = 2000
+		#Chemical transfer rate in mB per tick of the tank the Chemical Arrows Unit adds to Meka-Bow.
+		# Default: 256
+		# Range: 1 ~ 9223372036854775807
+		transfer_rate = 256
+		#Chemical consumed in mB per arrow infused by the Chemical Arrows Unit. Arrows are fired without an effect when the tank runs dry.
+		# Default: 10
+		# Range: 1 ~ 9223372036854775807
+		usage_per_shot = 10
+		#Seconds a target hit by a hydrogen infused arrow burns for. Set to 0 to disable hydrogen arrows.
+		# Default: 5
+		# Range: 0 ~ 1000
+		hydrogen_burn_seconds = 5
+		#Duration in ticks of the Poison applied by a sulfuric acid infused arrow. Set to 0 to disable sulfuric acid arrows.
+		# Default: 100
+		# Range: 0 ~ 72000
+		sulfuric_acid_duration = 100
+		#Amplifier of the Poison applied by a sulfuric acid infused arrow. 0 is level I.
+		# Default: 0
+		# Range: 0 ~ 9
+		sulfuric_acid_amplifier = 0
+		#Duration in ticks of the Weakness applied by a hydrogen chloride infused arrow. Set to 0 to disable hydrogen chloride arrows.
+		# Default: 100
+		# Range: 0 ~ 72000
+		hydrogen_chloride_duration = 100
+		#Amplifier of the Weakness applied by a hydrogen chloride infused arrow. 0 is level I.
+		# Default: 0
+		# Range: 0 ~ 9
+		hydrogen_chloride_amplifier = 0
+		#Duration in ticks of the Slowness applied by a water vapor infused arrow, which also extinguishes the target. Set to 0 to disable water vapor arrows.
+		# Default: 60
+		# Range: 0 ~ 72000
+		water_vapor_duration = 60
+		#Amplifier of the Slowness applied by a water vapor infused arrow. 0 is level I.
+		# Default: 0
+		# Range: 0 ~ 9
+		water_vapor_amplifier = 0
 
 #Meka-Gun Settings
 [meka_gun]
@@ -132,4 +191,67 @@ module_damage_custom = 32
 	# Range: 0 ~ 9223372036854775807
 	base_charge_rate = 350000
 	#Whether Meka-Gun can be enchanted. False by default. Use at your own risk.
+	enchantments = false
+	#Additional cost in Joules of using Meka-Gun, multiplied by the amount of installed Cooling Units.
+	# Default: 125000
+	# Range: 0 ~ 9223372036854775807
+	cooling_energy_usage = 125000
+	#Extra heat percentage lost per second for each installed Cooling Unit.
+	# Default: 5
+	# Range: 0 ~ 10000
+	cooling_heat_loss_bonus = 5
+	#Ticks removed from the Meka-Gun cooldown delay for each installed Cooling Unit.
+	# Default: 3
+	# Range: 0 ~ 10000
+	cooling_delay_reduction = 3
+	#Volume of the looping Meka-Gun laser sound. Set to 0 to mute it.
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	laser_sound_volume = 1.0
+
+#Meka-Rifle Settings
+[meka_rifle]
+	#Damage of a Meka-Rifle plasma shell to the entity it hits. Entities caught in a Plasma Blast Unit blast take less.
+	base_damage = 16
+	#Cost in Joules of each Meka-Rifle shot.
+	# Default: 400000
+	# Range: 0 ~ 9223372036854775807
+	energy_usage = 400000
+	#Additional cost in Joules of using Meka-Rifle to apply Looting effect.
+	# Default: 125000
+	# Range: 0 ~ 9223372036854775807
+	looting_energy_usage = 125000
+	#Additional cost in Joules of each Meka-Rifle shot for every installed Plasma Blast Unit.
+	# Default: 150000
+	# Range: 0 ~ 9223372036854775807
+	blast_energy_usage = 150000
+	#Ticks between shots of Meka-Rifle while the use key is held.
+	# Default: 4
+	# Range: 1 ~ 1200
+	fire_interval = 4
+	#Speed of a plasma shell, in blocks per tick. Plasma shells fly straight and are not affected by gravity.
+	# Default: 3.0
+	# Range: 0.5 ~ 8.0
+	shell_speed = 3.0
+	#Radius in blocks of the blast with one Plasma Blast Unit installed. Plasma shells never damage blocks.
+	# Default: 3.0
+	# Range: 1.0 ~ 16.0
+	blast_radius = 3.0
+	#Blocks added to the blast radius for each Plasma Blast Unit installed after the first.
+	# Default: 1.0
+	# Range: 0.0 ~ 8.0
+	blast_radius_per_extra_unit = 1.0
+	#Seconds a target in the middle of a plasma blast burns for. Set to 0 to disable burning.
+	# Default: 4
+	# Range: 0 ~ 60
+	burn_seconds = 4
+	#Base energy capacity of Meka-Rifle.
+	# Default: 16000000
+	# Range: 0 ~ 9223372036854775807
+	base_energy_capacity = 16000000
+	#Base charge rate of Meka-Rifle.
+	# Default: 350000
+	# Range: 0 ~ 9223372036854775807
+	base_charge_rate = 350000
+	#Whether Meka-Rifle can be enchanted. False by default. Use at your own risk.
 	enchantments = false

@@ -14,6 +14,9 @@
 	#.
 	#If Bulk Ending should be enabled
 	enableBulkEnding = true
+	#.
+	#If Mechanical Mixers should automatically color items with Dye Fluids
+	enableAutomatedColoring = true
 
 #.
 #Dye Fluid contact coloring

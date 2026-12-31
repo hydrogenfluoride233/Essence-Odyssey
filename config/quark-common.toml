@@ -632,6 +632,11 @@
 		"Regular Hoe Radius" = 2
 		#Allowed values: [1,5]
 		"High Tier Hoe Radius" = 3
+		#This feature disables itself if any of the following mods are loaded:
+		# - rightclickharvest
+		#This is done to prevent content overlap.
+		#You can turn this on to force the feature to be loaded even if the above mods are also loaded.
+		"Ignore Anti Overlap" = false
 
 	[tweaks.improved_sponges]
 		#The maximum number of water tiles that a sponge can soak up. Vanilla default is 64.
@@ -679,6 +684,10 @@
 		"Pettable Denylist" = ["minecraft:ender_dragon", "minecraft:wither", "minecraft:armor_stand"]
 		#Even if `petAllMobs` is not set, these mobs can be pet
 		"Pettable Allowlist" = []
+		#Minimum distance to mob to allow petting, set to -1 to disable this limit.
+		"Min Pet Distance" = -1.0
+		#Maximum distance to mob to allow petting, set to -1 to disable this limit.
+		"Max Pet Distance" = -1.0
 
 	[tweaks.pig_litters]
 		#Allowed values: [1,)
@@ -728,6 +737,11 @@
 		#Which blocks should right click harvesting simulate a click on instead of breaking?
 		#This is for blocks like sweet berry bushes, which have right click harvesting built in.
 		"Right Clickable Blocks" = ["minecraft:sweet_berry_bush", "minecraft:cave_vines"]
+		#This feature disables itself if any of the following mods are loaded:
+		# - rightclickharvest
+		#This is done to prevent content overlap.
+		#You can turn this on to force the feature to be loaded even if the above mods are also loaded.
+		"Ignore Anti Overlap" = false
 
 	[tweaks.slabs_to_blocks]
 		#Slabs that should NOT be convertible back into full-blocks
@@ -968,6 +982,8 @@
 	#(Trumpet Trees)
 	[world.blossom_trees]
 		"Drop Leaf Particles" = false
+		#If true, generate hints for JEI based on the config that shows all possible biomes. These may not be 100% accurate if you have unusual configs
+		"Generate Hints" = true
 
 		[world.blossom_trees.blue]
 			Rarity = 200

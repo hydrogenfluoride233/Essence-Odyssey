@@ -60,6 +60,7 @@ mods.disabled/
 resourcepacks/*.zip
 !resourcepacks/Minecraft-Mod-Language-Modpack-Converted-1.21.1.zip
 config/patchouli_books/
+config/papyrus/defaults/
 schematics/
 # 本地材质包（ZigZag 测试版、BDcraft 音效包）：只在本机用，不进仓库也不进包
 resourcepacks/ZigZag*

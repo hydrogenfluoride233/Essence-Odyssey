@@ -45,6 +45,8 @@
 		tickUnloadedNetworkElements = false
 		#If the version checker should be enabled.
 		versionChecker = true
+		#If storages that push their changes should be observed through those changes instead of being polled. Only disable this when debugging.
+		ingredientNetworkObserverEnablePush = true
 
 	[general.general]
 		#The energy usage multiplier for networks.

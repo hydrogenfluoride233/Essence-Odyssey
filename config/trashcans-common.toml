@@ -1,8 +1,11 @@
+# Config of Trash Cans (trashcans).
+# Used by the game and by servers. On a server, the server's copy counts and is sent to its players.
+# Edit it in game with the Mod configs button in the pause menu, or the Config button in the mod list.
+
 # Whether to allow retrieving the last couple deleted items from the trash can screen
-# Allowed values: true, false - Default: true
+# Default: true
 retrieveDeletedItems = true
 
 # Can radioactive fluids from Mekanism be voided?
-# Allowed values: true, false - Default: false
+# Default: false
 allowVoidingNuclearWaste = false
-

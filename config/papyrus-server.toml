@@ -1,0 +1,18 @@
+# Config of Papyrus Config Library (papyrus).
+# Only used by servers, including the one inside singleplayer worlds.
+# Edit it in game with the Mod configs button in the pause menu, or the Config button in the mod list.
+
+# Whether changes to config files apply while a dedicated server runs.
+# Default: true
+watchFiles = true
+
+# Editing the server's configs from a client.
+[remoteEditing]
+    # Whether operators can edit the server's configs from their game.
+    # Default: true
+    enabled = true
+
+    # The permission level a player needs to edit the server's configs.
+    # Range: 0 to 4
+    # Default: 2
+    opLevel = 2
