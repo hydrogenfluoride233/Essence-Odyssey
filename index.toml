@@ -234,7 +234,7 @@ hash = "7ad414d76b8d4e96826b20604d4d0900ae346b80dd68dc4048a45c52ca679725"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
-hash = "3abff28bde6d49acf12a0eba4d35ca84bd290b0ec53abcd50428e4486c26800d"
+hash = "af54abb10fe9cce14a967061f956f6f164d53ea0e203cb8f2d58c527ef8deab7"
 
 [[files]]
 file = "config/apotheosis/apotheosis.cfg"
@@ -2089,8 +2089,8 @@ file = "config/environmental/tech/void_miner/void_miner.json"
 hash = "d625e60113c40a071382fa0a691435c055e6eff6b40468700966829126256c54"
 
 [[files]]
-file = "config/essenceodyssey/world_interactions.json"
-hash = "b89ae76253fcf77e821b6fc1188342f541fe7a1428828c887edf43acdf7f5bc8"
+file = "config/eocore/world_interactions.json"
+hash = "f86fe78a808fc31dd6c187e4700227faa99401a3c33c8c8f61842bf53df9c004"
 
 [[files]]
 file = "config/eternal_starlight.json"
@@ -2210,15 +2210,15 @@ hash = "269c952af2a94ffe50d07040b65920a9e436727267e617fffe77a1b63524f084"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "667a11b926ee23150d367da7b74d10dbe0318b050079f37477d0f786307d649f"
+hash = "4149c746f21a22f8957f1e8c1e718124e657fce86c9f5bd2e7526bd7e607122e"
 
 [[files]]
 file = "config/fancymenu/customization/universal_layout.txt"
-hash = "7bd65f03aee4761d3fe5ba1782ff049f01a430f926fdc0aeb01d5a13d1a76c65"
+hash = "49a86fde247dadb15ab8540157f71a9e8809590c28acc9c0b8a06c176fec4106"
 
 [[files]]
 file = "config/fancymenu/customization/universal_layout_cobalt.txt"
-hash = "ae1ad8457fe1ce80b63009b89ccde7c7472d5570c04d01704e2cf51b314fece1"
+hash = "e7e732580c03079fe25f44acc914d530786515d30f2c31cec8878284d12dc8ce"
 
 [[files]]
 file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
@@ -2570,7 +2570,7 @@ hash = "438d67201d31d99334ab1b7ca77ea69ed7a631a8e36933ca4f230c914c306c3e"
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "f079ed1bd07ccaa7692e063ae9eb39e49d84df295de76e887786d56aaba207f2"
+hash = "3ce00c8e05a471f7a06721f486eb1552a700e5a192eb1d97957dcb80cb33df83"
 
 [[files]]
 file = "config/jei_command/jeed-injected.json"
@@ -3653,12 +3653,20 @@ file = "kubejs/assets/envirotech/lang/zh_cn.json"
 hash = "fe0ec65a434ae80c601c174aadf33ab34d205691e329d14080fe8c08c1d3a876"
 
 [[files]]
+file = "kubejs/assets/eocore/lang/en_us.json"
+hash = "d003e9193f0486c8a9a3c86fdb01ff67ba9550372bf570de1519de3c4ee74100"
+
+[[files]]
+file = "kubejs/assets/eocore/lang/zh_cn.json"
+hash = "47f585a3d39e0fe820dceef417cd918426fc5aca46e0f4e1369aa8136b470118"
+
+[[files]]
 file = "kubejs/assets/essenceodyssey/lang/en_us.json"
-hash = "2ba6d86ce02cf9907e45a6259a1e5b8ec3bc9443739514e91d4f3b26f79592f8"
+hash = "e289e6030b3099fc022aa08e1b979077e8eadb78ef044e5bd2218f3d83dd33d2"
 
 [[files]]
 file = "kubejs/assets/essenceodyssey/lang/zh_cn.json"
-hash = "6ba6692365ef30eede6a5a35d846c03f5b028557d361a31c4c6b8c310407a5b4"
+hash = "23c24f3751648b15e96345684b5b575cdb158b8431302839a4608cf29230dc91"
 
 [[files]]
 file = "kubejs/assets/essenceodyssey/tips/1.json"
@@ -6390,7 +6398,7 @@ hash = "758f3d724ce8e2742cd43b230ea5076994bb61f9f1824434696fec057ee2a593"
 
 [[files]]
 file = "kubejs/server_scripts/MMCR/MMCR_models.js"
-hash = "572f3ee08bfe28b246a0fd99df6c5954207cad803734638df7a2eb51fedba398"
+hash = "b810e88df4652c6aa857a1c58b0ff1dc7e67c38e00fd5b5c747dbf46975aef26"
 
 [[files]]
 file = "kubejs/server_scripts/MMCR/MMCR_recipes.js"
@@ -7474,8 +7482,8 @@ hash = "54491cef961d7307b20d40a7a14b2f1510225964558cbf2028c9075aede49374"
 metafile = true
 
 [[files]]
-file = "mods/essenceodyssey-build.68.jar"
-hash = "b071c50bce385340e6c6bde9df1d6189e7397b33ef8fb5499bf4bebd23f759bd"
+file = "mods/essenceodyssey-build.75.jar"
+hash = "123cae7dd108cec8462c94569851dd3198f98442771a5f766b80e2ef265d178c"
 
 [[files]]
 file = "mods/eternal-starlight-delight.pw.toml"
