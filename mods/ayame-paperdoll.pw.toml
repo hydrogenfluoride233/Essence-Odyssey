@@ -1,13 +1,13 @@
 name = "Ayame PaperDoll"
-filename = "ayame-paperdoll-neoforge-4.4.1+1.21.1.jar"
+filename = "ayame-paperdoll-neoforge-5.2.2-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "0a0de4a4232deacb5e24152e6042f14864568dd6"
+hash = "c00955b84894fe6ea2e18c8bb6a8b20f52c0d57f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 6089792
+file-id = 10658951
 project-id = 1133652

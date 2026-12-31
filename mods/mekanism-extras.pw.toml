@@ -1,13 +1,13 @@
 name = "Mekanism Extras"
-filename = "mekanism_extras-1.21.1-1.4.2.jar"
+filename = "mekanism_extras-1.21.1-1.4.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "aa4d6ddb0d25c596ccb7c369b3d2b6110a9867b1"
+hash = "f40d66ae7203cc0f0c022a9e48e5718ed33f2762"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9476799
+file-id = 10699313
 project-id = 1026040

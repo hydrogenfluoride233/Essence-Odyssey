@@ -1,13 +1,13 @@
 name = "Just Enough Immersive Multiblocks"
-filename = "jeimultiblocks-1.21.1-1.0.6.jar"
+filename = "jeimultiblocks-1.21.1-1.0.7.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "3c0a8b4823083151572656c702e5a2b45720ab4f"
+hash = "8475d6926173028fa9bed48a5af3fa5fadb0801b"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7131196
+file-id = 10536894
 project-id = 634571

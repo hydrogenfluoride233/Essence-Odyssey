@@ -1,13 +1,13 @@
 name = "Create: Dragons Plus"
-filename = "CreateDragonsPlus-1.11.9.jar"
+filename = "CreateDragonsPlus-1.11.10.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "67ffcb61207a7dbc6b1e70f0473ddbacb19d44eb"
+hash = "23b51613302186856432a1b95934eeeb844c5925"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8900055
+file-id = 10672185
 project-id = 1216624

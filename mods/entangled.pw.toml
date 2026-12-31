@@ -1,13 +1,13 @@
 name = "Entangled"
-filename = "entangled-1.3.22-neoforge-mc1.21.jar"
+filename = "entangled-1.4.1-neoforge-mc1.21.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "d8086018431d24089b054b40a7f54484be2eaec2"
+hash = "15a4b0092a36ca6aa31617b92e1856b65732b91c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10357079
+file-id = 10599924
 project-id = 301034

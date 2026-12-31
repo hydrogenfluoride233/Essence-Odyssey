@@ -1,13 +1,13 @@
 name = "Integrated Dynamics"
-filename = "integrateddynamics-1.21.1-neoforge-1.40.1-2596.jar"
+filename = "integrateddynamics-1.21.1-neoforge-1.40.6-2758.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "10969497fa01e0ecf5b5725e177e85376b9a98cb"
+hash = "5c247f8093b90434dee008634df01bde756f25d5"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10496922
+file-id = 10736903
 project-id = 236307

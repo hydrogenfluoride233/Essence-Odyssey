@@ -1,13 +1,13 @@
 name = "Create Deco"
-filename = "createdeco-2.1.3.jar"
+filename = "createdeco-2.2.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "93d9eff58b46c6953e907d071e6be4e3ce07be38"
+hash = "b03b4726b3348bcb2c70e9ef5d0a4661b065d895"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7943181
+file-id = 10542122
 project-id = 509285

@@ -1,13 +1,13 @@
 name = "Chat Heads"
-filename = "chat_heads-0.15.7-neoforge-1.21.jar"
+filename = "chat_heads-0.15.9-neoforge-1.21.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "536b2af675229d2a33eb4cf5afbe7148a62d5f3f"
+hash = "4ae149bc0bd72bb1d3349d77ba4565da1cafa6d9"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8642154
+file-id = 10650825
 project-id = 407206

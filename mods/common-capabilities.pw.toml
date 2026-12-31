@@ -1,13 +1,13 @@
 name = "Common Capabilities"
-filename = "commoncapabilities-1.21.1-neoforge-2.12.0.jar"
+filename = "commoncapabilities-1.21.1-neoforge-2.12.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "f3f25c92cbb2289633d4389074f211ed24ed69cf"
+hash = "41b87ea9ecfac7c95d9c1f80eb2b53636fa4e32c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10471762
+file-id = 10715442
 project-id = 247007

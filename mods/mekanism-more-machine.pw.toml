@@ -1,13 +1,13 @@
 name = "Mekanism:More Machine"
-filename = "mekmm-1.21.1-1.4.2.jar"
+filename = "mekmm-1.21.1-1.4.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "7f5ad79707022186dfc5ffd0120150cabd3d333e"
+hash = "ae1a2a65c5c844b28ac983ed16d4f8c3427d597a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9393169
+file-id = 10556821
 project-id = 1275257

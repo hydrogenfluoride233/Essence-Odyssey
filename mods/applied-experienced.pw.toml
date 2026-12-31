@@ -1,13 +1,13 @@
 name = "Applied Experienced"
-filename = "applied-experienced-1.21.1-1.4.0-build-15.jar"
+filename = "applied-experienced-1.21.1-1.4.1-build-17.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "fdce0823f633f9ffc9f0ba00b4f7dc92c8aaeb9d"
+hash = "66fb13166b4155b315147438614cfc5cbbe5a940"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9666597
+file-id = 10629313
 project-id = 1157608

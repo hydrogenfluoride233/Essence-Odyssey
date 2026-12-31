@@ -1,0 +1,13 @@
+name = "Kenergy Engineering Retechnicalized"
+filename = "kenergyengineering-1.21.1-21.4.1.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c68740a0d9bfcb685fcd79f84a68c541c96b5909"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10648273
+project-id = 1545758
