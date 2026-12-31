@@ -76,6 +76,17 @@ The developer documents are in Chinese:
 | [项目结构](.github/项目结构.md) (project layout) | What each folder holds, how the KubeJS scripts are organized and loaded, the packwiz manifest, which files are generated |
 | [THIRD-PARTY](THIRD-PARTY.md) | Sources and licenses of third-party translations and textures |
 
+## Essence Odyssey Suite
+
+Essence Odyssey includes two mods developed for the pack. NeoForge lists them separately, but both ship in one JAR. No separate download is needed.
+
+| Mod | Mod ID | Features |
+|---|---|---|
+| Essence Odyssey Core | `eocore` | Manages assets and visual effects, including altar sparkles, and adds the World Interaction category to JEI |
+| Essence Odyssey Materials | `eomaterials` | Adds plates, wires, rods, gears and dusts in a consistent visual style. The pack gives these items priority in Almost Unified |
+
+This repository includes the compiled JAR. The author keeps the source code and original art files for both mods private.
+
 ## Credits (in no particular order)
 
 > The contributor list is kept in Chinese on purpose: several entries are community in-jokes whose wording does not survive translation.
@@ -101,11 +112,11 @@ The developer documents are in Chinese:
 |---|---|
 | The modpack and everything under `config/`, `defaultconfigs/` and `kubejs/` | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | Original `.js` scripts under `kubejs/` | [MIT](kubejs/LICENSE) |
-| The in-house core mod `Essence Odyssey Core` (`essenceodyssey`) | All Rights Reserved; unmodified binaries may be redistributed with this pack, and release builds are also published on CurseForge; not for use in other modpacks; no public API |
+| `Essence Odyssey Suite` (both `eocore` and `eomaterials`) | All Rights Reserved; unmodified binaries may be redistributed with this pack, and release builds are also published on CurseForge; not for use in other modpacks; no public API |
 | Third-party content (mods, community translations, adapted textures) | Their own licenses; see [THIRD-PARTY.md](THIRD-PARTY.md) |
 
-The CC BY-NC-SA 4.0 row above does not cover the two bare jars under `mods/` (`Aether's Delight` and the core mod); they are distributed under their own projects' terms and the table above.
+The CC BY-NC-SA 4.0 row above does not cover the two bare jars under `mods/` (`Aether's Delight` and `Essence Odyssey Suite`); they are distributed under their own projects' terms and the table above.
 
-The title screen art is drawn by 萧云 and is owned by the pack author; it ships with the core mod, and the artist keeps the right to show the artwork for personal promotion.
+The title screen art is drawn by 萧云 and is owned by the pack author; it ships with `Essence Odyssey Suite`, and the artist keeps the right to show the artwork for personal promotion.
 
 If you repost or adapt this pack, credit "Essence Odyssey by hydrogenfluoride", link the license, and state whether you made changes; commercial use is not allowed, and adaptations must be released under the same license. Full text: [LICENSE](LICENSE).

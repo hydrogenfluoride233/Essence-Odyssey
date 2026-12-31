@@ -74,6 +74,17 @@ CurseForge 项目页：<https://www.curseforge.com/minecraft/modpacks/essence-od
 | [项目结构](.github/项目结构.md) | 各目录放什么、KubeJS 脚本怎么组织与加载、packwiz 清单、哪些文件是生成的 |
 | [第三方内容与致谢](THIRD-PARTY.md) | 汉化、贴图等第三方内容的来源与许可 |
 
+## Essence Odyssey Suite
+
+《本源远征》自研的两个模组随整合包一起安装。NeoForge 的模组列表里有两项，它们共用一个 JAR，无需单独下载。
+
+| 模组 | Mod ID | 功能 |
+|---|---|---|
+| Essence Odyssey Core | `eocore` | 管理资源和视觉效果，提供祭坛光点、JEI「世界交互」页等跨模组功能 |
+| Essence Odyssey Materials | `eomaterials` | 注册板、线、杆、齿轮和粉，提供统一风格的贴图。整合包通过 Almost Unified 优先选用这些物品 |
+
+本仓库提供编译好的 JAR。两个模组的源码和美术源文件由作者私下维护。
+
 ## 贡献者（排名不分先后）
 
 | 角色 | 贡献 | 联系方式 |
@@ -97,11 +108,11 @@ CurseForge 项目页：<https://www.curseforge.com/minecraft/modpacks/essence-od
 |---|---|
 | 整合包本体，以及 `config/`、`defaultconfigs/`、`kubejs/` 下的配置、数据、资源与汉化 | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)（署名—非商业性使用—相同方式共享） |
 | `kubejs/` 目录下作者原创的 `.js` 脚本 | [MIT](kubejs/LICENSE) |
-| 自研核心模组 `Essence Odyssey Core`（`essenceodyssey`） | All Rights Reserved；允许未修改的二进制随本整合包分发，正式版亦发布在 CurseForge；不用于其它整合包、不提供公共 API |
+| 自研模组集合 `Essence Odyssey Suite`（含 `eocore` 和 `eomaterials`） | All Rights Reserved；允许未修改的二进制随本整合包分发，正式版亦发布在 CurseForge；不用于其它整合包、不提供公共 API |
 | 第三方内容（各模组、社区汉化、他人素材） | 各自原始许可，见 [THIRD-PARTY.md](THIRD-PARTY.md) |
 
-上表的 CC BY-NC-SA 4.0 不覆盖 `mods/` 下的两个裸 jar（`Aether's Delight` 与自研核心模组），它们按各自项目与上表的条款分发。
+上表的 CC BY-NC-SA 4.0 不覆盖 `mods/` 下的两个裸 jar（`Aether's Delight` 与 `Essence Odyssey Suite`），它们按各自项目与上表的条款分发。
 
-标题画面插画由萧云绘制，版权归作者；它随核心模组分发，绘者保留作品用于个人宣传的权利。
+标题画面插画由萧云绘制，版权归作者；它随 `Essence Odyssey Suite` 分发，绘者保留作品用于个人宣传的权利。
 
 转载或改编请注明「Essence Odyssey / 本源远征 by hydrogenfluoride」、附协议链接并标明是否改动；禁止商业使用；改编作品需以相同协议发布。协议全文见 [LICENSE](LICENSE)。
