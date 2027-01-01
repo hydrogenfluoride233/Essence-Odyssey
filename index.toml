@@ -7503,8 +7503,8 @@ hash = "54491cef961d7307b20d40a7a14b2f1510225964558cbf2028c9075aede49374"
 metafile = true
 
 [[files]]
-file = "mods/essenceodyssey-build.75.jar"
-hash = "123cae7dd108cec8462c94569851dd3198f98442771a5f766b80e2ef265d178c"
+file = "mods/essenceodysseysuite-build.76.jar"
+hash = "91b43054d887bceadb51905f11da13199b3feb45ae59805f973a9cf3755bc61f"
 
 [[files]]
 file = "mods/eternal-starlight-delight.pw.toml"
