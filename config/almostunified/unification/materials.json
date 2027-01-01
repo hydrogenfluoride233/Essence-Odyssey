@@ -18,6 +18,14 @@
     "mekanism_extras",
     "kenergyengineering",
     "neovitae",
+    "appflux",
+    "envirocore",
+    "extendedae",
+    "twilightforest",
+    "eternal_starlight",
+    "astralsorcery",
+    "deep_aether",
+    "naturesaura",
     "kubejs"
   ],
   "priority_overrides": {},
@@ -45,7 +53,9 @@
     "c:wires/{material}",
     "c:silicon"
   ],
-  "ignored_tags": [],
+  "ignored_tags": [
+    "c:gems/quartz"
+  ],
   "ignored_items": [],
   "ignored_recipe_types": [
     "cucumber:shaped_tag"

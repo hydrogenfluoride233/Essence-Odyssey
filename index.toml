@@ -226,7 +226,7 @@ hash = "b70f57eadf6eec0ce43acd4c441f08feac1432826e04cb8e2736a73997c20c08"
 
 [[files]]
 file = "config/almostunified/placeholders.json"
-hash = "8936362345c7bc022dd944d421f45665c6883b4179aa8b2d41b7c75c94b144f9"
+hash = "787cbe5e665e536e3ff22afa48186c81eb9456f8500e535555a49ba91e3dd208"
 
 [[files]]
 file = "config/almostunified/startup.json"
@@ -238,7 +238,7 @@ hash = "7ad414d76b8d4e96826b20604d4d0900ae346b80dd68dc4048a45c52ca679725"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
-hash = "eca57b00e2e3277df3dd9747ac554660c5747e6a998de902eb55b42f86335921"
+hash = "efe4997608e82d54feb632f7f9ef410ba7af1b5e3f05d290d303c21179bfe459"
 
 [[files]]
 file = "config/apotheosis/apotheosis.cfg"
