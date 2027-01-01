@@ -74,6 +74,14 @@ CurseForge 项目页：<https://www.curseforge.com/minecraft/modpacks/essence-od
 | [项目结构](.github/项目结构.md) | 各目录放什么、KubeJS 脚本怎么组织与加载、packwiz 清单、哪些文件是生成的 |
 | [第三方内容与致谢](THIRD-PARTY.md) | 汉化、贴图等第三方内容的来源与许可 |
 
+### AI 辅助开发
+
+作者使用 DeepSeek Harness（DSH）、Claude 和 Codex 辅助编写代码、查阅技术资料、整理和审阅文档。玩法设计与最终审核由作者负责。
+
+[![powered by dsh](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
+[![powered by Claude](https://img.shields.io/badge/powered_by-Claude-D97757?style=flat-square&logo=claude&logoColor=white)](https://github.com/anthropics/claude-code)
+[![powered by Codex](https://img.shields.io/badge/powered_by-Codex-10A37F?style=flat-square)](https://github.com/openai/codex)
+
 ## Essence Odyssey Suite
 
 《本源远征》自研的两个模组随整合包一起安装。NeoForge 的模组列表里有两项，它们共用一个 JAR，无需单独下载。

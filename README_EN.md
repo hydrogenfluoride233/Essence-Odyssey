@@ -76,6 +76,14 @@ The developer documents are in Chinese:
 | [项目结构](.github/项目结构.md) (project layout) | What each folder holds, how the KubeJS scripts are organized and loaded, the packwiz manifest, which files are generated |
 | [THIRD-PARTY](THIRD-PARTY.md) | Sources and licenses of third-party translations and textures |
 
+### AI-Assisted Development
+
+The pack author uses DeepSeek Harness (DSH), Claude, and Codex to help write code, research technical questions, and organize and review documentation. The author makes gameplay decisions and reviews the final changes.
+
+[![powered by dsh](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
+[![powered by Claude](https://img.shields.io/badge/powered_by-Claude-D97757?style=flat-square&logo=claude&logoColor=white)](https://github.com/anthropics/claude-code)
+[![powered by Codex](https://img.shields.io/badge/powered_by-Codex-10A37F?style=flat-square)](https://github.com/openai/codex)
+
 ## Essence Odyssey Suite
 
 Essence Odyssey includes two mods developed for the pack. NeoForge lists them separately, but both ship in one JAR. No separate download is needed.
