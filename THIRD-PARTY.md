@@ -33,7 +33,7 @@
 
 | 位置 / 文件 | 来源 | 许可 | 使用方式 |
 |---|---|---|---|
-| Essence Odyssey Suite 的 `eomaterials` 板、线、杆 | [Immersive Engineering: Reimmersed](https://www.curseforge.com/minecraft/texture-packs/ie-reimmersed) · RUBA | All Rights Reserved，[作者在评论区同意本项目使用](https://www.curseforge.com/minecraft/texture-packs/ie-reimmersed/comments) | 引用 IE 现有贴图。其他材料用获准的板、线、杆模板重着色，随 Suite 分发。授权限本项目，不随整合包许可转授 |
+| Essence Odyssey Suite 的 `eomaterials` 板、线、杆 | [Immersive Engineering: Reimmersed](https://www.curseforge.com/minecraft/texture-packs/ie-reimmersed) · RUBA | All Rights Reserved，[作者在评论区同意本项目使用](https://www.curseforge.com/minecraft/texture-packs/ie-reimmersed/comments)（[授权对话截图](.github/pictures/ie-reimmersed-permission.png)） | 引用 IE 现有贴图。其他材料用获准的板、线、杆模板重着色，随 Suite 分发。授权限本项目，不随整合包许可转授 |
 | Essence Odyssey Suite 的 `eomaterials` 粉、齿轮 | [Mekanism](https://github.com/mekanism/Mekanism) · Aidan C. Brady、[Industrial Foregoing](https://github.com/InnovativeOnlineIndustries/Industrial-Foregoing) · Buuz135（贴图署名 CyanideX 和 Unity 团队） | MIT | 引用已有贴图，其他材料用钢粉、铁齿轮模板重着色。来源与许可全文随 JAR 的 `META-INF/EO-NOTICES.txt` 分发 |
 | `kubejs/assets/kubejs/textures/item/rune_{aqua,ignis,terra,spring,summer,autumn,winter}.png` | 植物魔法 Botania（作者 Vazkii） | Botania License | 使用原图（`rune_aqua`／`ignis`／`terra` 分别由 Botania 的 `rune_water`／`fire`／`earth` 改名而来） |
 | `kubejs/assets/kubejs/textures/item/rune_{aer,perditio,ordo}.png` | 植物魔法 Botania（作者 Vazkii） | Botania License | 由 Botania 的 `rune_air`／`gluttony`／`sloth` 换色改编 |
