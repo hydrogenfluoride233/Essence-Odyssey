@@ -219,3 +219,6 @@ game-path.txt
 
 # KubeJS 网页调试服务：每台机器启动时自己生成，带本机的访问令牌
 /kubejs/config/web_server.json
+
+# Suite 开发实例专用的材料统计命令
+/kubejs/server_scripts/material_report.js
