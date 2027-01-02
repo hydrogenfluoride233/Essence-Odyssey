@@ -383,6 +383,10 @@ ServerEvents.recipes(event=>{
     ])
 
     //kenergyengineering
+    PulverizerOres.forEach(group=>collect(group.metals,[
+        `kenergyengineering:pulverizer/chain/{metal}_raw_dust_${group.provider}`,
+        `kenergyengineering:pulverizer/chain/{metal}_block_dust_${group.provider}`,
+    ]))
     collect(["chlorium","copper","gold","iron","mushrium","nickel","powered_tin","tin"],[
         "kenergyengineering:compressor/{metal}_plate",
         "kenergyengineering:compressor/{metal}_rod",

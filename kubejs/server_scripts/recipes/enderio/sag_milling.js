@@ -30,17 +30,19 @@ ServerEvents.recipes(event=>{
     MetalConfig.forEach(metal=>{
         const rawItemId = `${metal.raw_mod}:${metal.raw_item}`
 
-        event.recipes.enderio.sag_milling(
-            [
-                metal.dust,
-                SagMillOutput.of(metal.dust,0.8),
-                SagMillOutput.of(metal.secondary_dust,0.2),
-            ],
-            rawItemId
-        )
-        .energy(2400)
-        .bonus(SagMillBonus.CHANCE_ONLY)
-        .id(`kubejs:enderio/sag_milling/${metal.name}_raw`)
+        if(metal.secondary_dust){
+            event.recipes.enderio.sag_milling(
+                [
+                    metal.dust,
+                    SagMillOutput.of(metal.dust,0.8),
+                    SagMillOutput.of(metal.secondary_dust,0.2),
+                ],
+                rawItemId
+            )
+            .energy(2400)
+            .bonus(SagMillBonus.CHANCE_ONLY)
+            .id(`kubejs:enderio/sag_milling/${metal.name}_raw`)
+        }
 
         if(FactoryMetals.includes(metal.name)) return
 
@@ -55,9 +57,9 @@ ServerEvents.recipes(event=>{
 
     event.recipes.enderio.sag_milling(
         [
-            "occultism:silver_dust",
-            SagMillOutput.of("occultism:silver_dust",0.8),
-            SagMillOutput.of("mekanism:dust_gold",0.2),
+            "eomaterials:silver_dust",
+            SagMillOutput.of("eomaterials:silver_dust",0.8),
+            SagMillOutput.of("eomaterials:gold_dust",0.2),
         ],
         "occultism:raw_silver"
     )

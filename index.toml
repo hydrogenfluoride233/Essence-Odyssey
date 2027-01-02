@@ -6434,7 +6434,7 @@ hash = "a782a6801179d1fafbbaa2fa9caff393763783195ba3e6da74ab136d9d0a1492"
 
 [[files]]
 file = "kubejs/server_scripts/data.js"
-hash = "2ebd8095110a9e4ee47ff1cdccbac51a3fcdeeca971e8a9748d28fccfb57bc44"
+hash = "848e8f4bf4256fbd4d0c845bd558ba6bf42515d784d5deed0aeb5abf50129ceb"
 
 [[files]]
 file = "kubejs/server_scripts/functions.js"
@@ -6590,7 +6590,7 @@ hash = "fa3a6ce5898da71c6432d8adc9824cd00d85b8dd9aff64fcfe7d488b3c7419ff"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/enderio/sag_milling.js"
-hash = "360e83b20ebfe58a70562021d42d6ad8a3c6f95c9dff8f0f698ffd9de011cabb"
+hash = "c33ef4a678d607fef49fc239a5e0892defea4723ad2165f39b36b35021d084dd"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/eternal_starlight/alloy.js"
@@ -6678,7 +6678,7 @@ hash = "a5ad449f2fdb466e1ae4ad1424cbc156425dcc14fdd1a9af2142df00be6e11c7"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/kenergyengineering/pulverizer.js"
-hash = "8eb0cec0da61f5b0609edc3d51fce775b506d1a470200d35c0bc164e71097d13"
+hash = "7b1e847757c30873bb701f13805be93d04880579054c92ec3f736a8b3b7e7d89"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/lychee/block_crushing.js"
@@ -6850,7 +6850,7 @@ hash = "b2b4dbd3f23a7dd161c3be9dc3eb2f228de338fc13b0d470d6ce32358ab2edab"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/remove.js"
-hash = "3fa47a941d634e8bab3e24df36a84ac231ef6b571ee34a3f4150b99a5d1f3a50"
+hash = "249d30fe571d69a23da5e9460c807806f849e8d6d7f6ed659d4bb5595483b413"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/replace_input.js"

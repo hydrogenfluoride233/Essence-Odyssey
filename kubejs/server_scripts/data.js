@@ -82,6 +82,12 @@ const MetalForms = [
     {form:"gear",suffix:"gear",input:4,output:1,mold:"gear",mould:"gear"},
 ]
 
+//科能粉碎
+const PulverizerOres = [
+    {provider:"immersiveengineering",metals:["aluminum","nickel","silver"]},
+    {provider:"mekanism",metals:["copper","gold","iron","lead","osmium","tin","uranium"]},
+]
+
 //矿石处理
 const MetalConfig = [
     {
@@ -89,9 +95,9 @@ const MetalConfig = [
         raw_mod:"create",
         raw_item:"raw_zinc",
         raw_block:"raw_zinc_block",
-        dust:"neovitae:zinc_dust",
+        dust:"eomaterials:zinc_dust",
         ingot:"create:zinc_ingot",
-        secondary_dust:"mekanism:dust_copper",
+        secondary_dust:"eomaterials:copper_dust",
     },
     {
         name:"iesnium",
@@ -100,25 +106,24 @@ const MetalConfig = [
         raw_block:"raw_iesnium_block",
         dust:"occultism:iesnium_dust",
         ingot:"occultism:iesnium_ingot",
-        secondary_dust:"occultism:silver_dust",
+        secondary_dust:"eomaterials:silver_dust",
     },
     {
         name:"nickel",
         raw_mod:"immersiveengineering",
         raw_item:"raw_nickel",
         raw_block:"raw_block_nickel",
-        dust:"immersiveengineering:dust_nickel",
+        dust:"eomaterials:nickel_dust",
         ingot:"immersiveengineering:ingot_nickel",
-        secondary_dust:"mekanism:dust_iron",
+        secondary_dust:"eomaterials:iron_dust",
     },
     {
         name:"aluminum",
         raw_mod:"immersiveengineering",
         raw_item:"raw_aluminum",
         raw_block:"raw_block_aluminum",
-        dust:"immersiveengineering:dust_aluminum",
+        dust:"eomaterials:aluminum_dust",
         ingot:"immersiveengineering:ingot_aluminum",
-        secondary_dust:"mekanism:dust_iron",
     },
 ]
 
