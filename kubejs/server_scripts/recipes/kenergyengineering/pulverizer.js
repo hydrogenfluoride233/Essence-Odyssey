@@ -36,7 +36,7 @@ ServerEvents.recipes(event=>{
         }
         pulverize("raw",`2x ${line.crushed}`,line.rawTag,80)
         pulverize("raw_block",`18x ${line.crushed}`,line.blockTag,720)
-        pulverize("ore_dust",`2x ${line.oreDust}`,line.sand,120)
-        pulverize("dust_from_ore_dust",line.dust,line.oreDust,60)
+        OreDustInputs.forEach(input=>
+            pulverize(`dust_from_${input.suffix}`,line.dust,line[input.form],60))
     })
 })

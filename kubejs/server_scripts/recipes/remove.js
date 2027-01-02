@@ -7,7 +7,11 @@ ServerEvents.recipes(event=>{
     {id:"actuallyadditions:iron_casing"},
     {id:"actuallyadditions:basic_coil"},
     {id:"actuallyadditions:advanced_coil"},
-    {id:"actuallyadditions:crusher"},
+    {output:"actuallyadditions:crusher"},
+    {output:"actuallyadditions:crusher_double"},
+    {id:"actuallyadditions:reset/crusher"},
+    {id:"actuallyadditions:reset/crusher_double"},
+    {type:"actuallyadditions:crushing"},
     {id:"actuallyadditions:atomic_reconstructor"},
     {id:"actuallyadditions:canola_press"},
     {id:"actuallyadditions:empowerer"},
@@ -426,8 +430,6 @@ ServerEvents.recipes(event=>{
     //倍矿中间物
     const ores = OreLines.map(line=>line.metal)
     collect(ores,[
-        "actuallyadditions:crushing/{metal}_ore",
-        "actuallyadditions:crushing/deepslate_{metal}_ore",
         "create:crushing/{metal}_ore",
         "create:crushing/deepslate_{metal}_ore",
         "create:crushing/raw_{metal}",

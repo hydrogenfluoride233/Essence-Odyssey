@@ -54,6 +54,10 @@ ServerEvents.recipes(event=>{
 
     //倍矿中间物
     OreLines.forEach(line=>{
+        OreDustInputs.forEach(input=>
+            event.recipes.mekanism.crushing(line.dust,line[input.form])
+                .id(`${id_prefix}${line.metal}_dust_from_${input.suffix}`))
+
         event.recipes.mekanism.crushing(line.dirtyDust,line.clump)
             .id(`${id_prefix}${line.metal}_dirty_dust`)
     })

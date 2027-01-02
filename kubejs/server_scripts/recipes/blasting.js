@@ -34,4 +34,9 @@ ServerEvents.recipes(event=>{
         )
         .id(`${id_prefix}${namespace}/blasting/${path}`)
     })
+
+    //倍矿中间物
+    OreLines.forEach(line=>
+        event.blasting(line.ingot,line.crushed,0.1)
+            .id(`${id_prefix}eomaterials/blasting/crushed_raw_${line.metal}`))
 })

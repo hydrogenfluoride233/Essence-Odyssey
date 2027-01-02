@@ -22,4 +22,14 @@ ServerEvents.recipes(event=>{
             "result":{"type":"occultism:item","count":1,"id":recipe.output}
         })
         .id(recipe.id))
+
+    //倍矿中间物
+    OreLines.forEach(line=>
+        event.custom({
+            type:"occultism:crystallize",
+            ignore_crystallize_multiplier:true,
+            ingredient:{item:line.sand},
+            result:{type:"occultism:item",count:2,id:line.oreDust},
+        })
+        .id(`${id_prefix}${line.metal}_ore_dust`))
 })

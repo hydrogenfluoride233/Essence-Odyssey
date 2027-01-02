@@ -1,6 +1,8 @@
 RecipeViewerEvents.removeEntries("item",event=>{
     const HideList = [
         //actuallyadditions
+        "actuallyadditions:crusher",
+        "actuallyadditions:crusher_double",
         "actuallyadditions:oil_generator",
         "actuallyadditions:coal_generator",
         "actuallyadditions:leaf_generator",

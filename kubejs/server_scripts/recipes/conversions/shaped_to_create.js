@@ -1,7 +1,6 @@
 ServerEvents.recipes(event=>{
     //有序合成=>动力合成：移除原配方并改为动力合成，产物沿用原配方
     const ShapedMechanicalList = [
-        "actuallyadditions:crusher_double",
         "actuallyadditions:powered_furnace",
         "actuallyadditions:fermenting_barrel",
         "actuallyadditions:feeder",

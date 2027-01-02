@@ -4,18 +4,6 @@ ServerEvents.recipes(event=>{
 
     const recipes = [
         {
-            output:"actuallyadditions:crusher",
-            pattern:["ABC","DED","CBA"],
-            key:{
-                A:"kubejs:token_confusion",
-                B:"ars_nouveau:glyph_crush",
-                C:"#c:cobblestones",
-                D:"actuallyadditions:basic_coil",
-                E:"actuallyadditions:iron_casing",
-            },
-            id:`${id_prefix}crusher`,
-        },
-        {
             output:"actuallyadditions:atomic_reconstructor",
             pattern:["ABA","ECE","ADA"],
             key:{

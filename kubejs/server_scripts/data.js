@@ -84,11 +84,12 @@ const MetalForms = [
 
 //倍矿中间物
 const OreLines = [
-    {metal:"iron",nugget:"minecraft:iron_nugget",wash:[0.75,"minecraft:redstone"],secondary:"eomaterials:tin_dust"},
+    {metal:"iron",ingot:"minecraft:iron_ingot",nugget:"minecraft:iron_nugget",wash:[0.75,"minecraft:redstone"],secondary:"eomaterials:tin_dust"},
 ].map(line=>{
     const metal = line.metal
     return {
         metal:metal,
+        ingot:line.ingot,
         nugget:line.nugget,
         wash:line.wash,
         secondary:line.secondary,
@@ -106,6 +107,12 @@ const OreLines = [
         dust:`eomaterials:${metal}_dust`,
     }
 })
+
+const OreDustInputs = [
+    {form:"crushed",suffix:"crushed"},
+    {form:"sand",suffix:"sand"},
+    {form:"oreDust",suffix:"ore_dust"},
+]
 
 //科能粉碎
 const PulverizerOres = [
