@@ -39,10 +39,9 @@ ServerEvents.recipes(event=>{
             event.recipes.immersiveengineering.crusher(toTagOutput(output),input,energy)
                 .id(`${id_prefix}${line.metal}_${name}`)
         }
-        crush("ore",`2x ${line.raw}`,line.oreTag,6000)
         crush("raw",`2x ${line.crushed}`,line.rawTag,3000)
         crush("raw_block",`18x ${line.crushed}`,line.blockTag,27000)
-        crush("sand",`2x ${line.sand}`,line.crushed,3000)
+        crush("dust_from_crushed",line.dust,line.crushed,1600)
         crush("dust_from_sand",line.dust,line.sand,1600)
         crush("dust_from_ore_dust",line.dust,line.oreDust,1600)
     })

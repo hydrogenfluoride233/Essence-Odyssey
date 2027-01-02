@@ -26,6 +26,16 @@ ServerEvents.recipes(event=>{
         },
     ]
 
+    //倍矿中间物
+    OreLines.forEach(line=>recipes.push({
+        item_input:line.crushed,
+        fluid_input:"250x minecraft:water",
+        item_output:`2x ${line.sand}`,
+        temperature:null,
+        pressure:2,
+        id:`${id_prefix}${line.metal}_sand`,
+    }))
+
     checkRecipe(recipes,Required)
 
     recipes.forEach(recipe=>{

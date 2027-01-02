@@ -117,4 +117,14 @@ ServerEvents.recipes(event=>{
 
         packagedNatureAltar(event,output,input,10000)
     })
+
+    //倍矿中间物
+    OreLines.forEach(line=>
+        event.recipes.naturesaura.altar(
+            `3x ${line.crushed}`,
+            line.rawTag,
+            5000,
+            100,
+            "naturesaura:crushing_catalyst"
+        ).id(`${id_prefix}raw_${line.metal}`))
 })

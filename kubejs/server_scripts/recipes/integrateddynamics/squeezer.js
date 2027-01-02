@@ -15,6 +15,14 @@ ServerEvents.recipes(event=>{
         },
     ]
 
+    //倍矿中间物
+    OreLines.forEach(line=>recipes.push({
+        item_input:line.rawTag,
+        item_output:line.crushed,
+        extra_item_output:[0.75,line.crushed],
+        id:`${id_prefix}raw_${line.metal}`,
+    }))
+
     checkRecipe(recipes,Required)
 
     recipes.forEach(recipe=>

@@ -19,4 +19,15 @@ ServerEvents.recipes(event=>{
             "post":recipe.action
         })
         .id(recipe.id))
+
+    //倍矿中间物
+    OreLines.forEach(line=>
+        event.custom({
+            type:"lychee:block_crushing",
+            item_in:toIngredientJson(line.rawTag),
+            post:[
+                `drop ${line.crushed}`,
+                `drop ${line.crushed} /0.5`,
+            ],
+        }).id(`${id_prefix}raw_${line.metal}`))
 })

@@ -34,10 +34,8 @@ ServerEvents.recipes(event=>{
             event.recipes.kenergyengineering.pulverizer([input],[output],time)
                 .id(`${id_prefix}${line.metal}_${name}`)
         }
-        pulverize("ore",`2x ${line.raw}`,line.oreTag,120)
         pulverize("raw",`2x ${line.crushed}`,line.rawTag,80)
         pulverize("raw_block",`18x ${line.crushed}`,line.blockTag,720)
-        pulverize("sand",`2x ${line.sand}`,line.crushed,80)
         pulverize("ore_dust",`2x ${line.oreDust}`,line.sand,120)
         pulverize("dust_from_ore_dust",line.dust,line.oreDust,60)
     })

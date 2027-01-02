@@ -89,8 +89,6 @@ ServerEvents.recipes(event=>{
 
     //倍矿中间物
     OreLines.forEach(line=>{
-        event.recipes.enderio.sag_milling(`2x ${line.raw}`,line.oreTag,2400,SagMillBonus.NONE)
-            .id(`${id_prefix}${line.metal}_ore`)
         const output = [`2x ${line.crushed}`]
         if(line.secondary) output.push(SagMillOutput.of(line.secondary,0.05))
         event.recipes.enderio.sag_milling(output,line.rawTag,2400,SagMillBonus.CHANCE_ONLY)

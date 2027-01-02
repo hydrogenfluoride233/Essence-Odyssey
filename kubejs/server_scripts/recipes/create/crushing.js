@@ -56,8 +56,6 @@ ServerEvents.recipes(event=>{
 
     //倍矿中间物
     OreLines.forEach(line=>{
-        event.recipes.create.crushing(`2x ${line.raw}`,toCreateInput(line.oreTag))
-            .id(`${id_prefix}${line.metal}_ore`)
         event.recipes.create.crushing(
             toCreateOutput([`2x ${line.crushed}`,[0.75,"create:experience_nugget"]]),
             toCreateInput(line.rawTag)
