@@ -51,4 +51,10 @@ ServerEvents.recipes(event=>{
             `#c:ingots/${metal}`
         )
         .id(`${id_prefix}${metal}_dust`))
+
+    //倍矿中间物
+    OreLines.forEach(line=>{
+        event.recipes.mekanism.crushing(line.dirtyDust,line.clump)
+            .id(`${id_prefix}${line.metal}_dirty_dust`)
+    })
 })

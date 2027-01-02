@@ -82,6 +82,33 @@ const MetalForms = [
     {form:"gear",suffix:"gear",input:4,output:1,mold:"gear",mould:"gear"},
 ]
 
+//倍矿中间物
+const OreLines = [
+    {metal:"iron",raw:"minecraft:raw_iron",nugget:"minecraft:iron_nugget",wash:[0.75,"minecraft:redstone"],secondary:"eomaterials:tin_dust"},
+].map(line=>{
+    const metal = line.metal
+    return {
+        metal:metal,
+        raw:line.raw,
+        nugget:line.nugget,
+        wash:line.wash,
+        secondary:line.secondary,
+        oreTag:`#c:ores/${metal}`,
+        rawTag:`#c:raw_materials/${metal}`,
+        blockTag:`#c:storage_blocks/raw_${metal}`,
+        crushed:`eomaterials:crushed_raw_${metal}`,
+        sand:`eomaterials:${metal}_ore_sand`,
+        oreDust:`eomaterials:${metal}_ore_dust`,
+        dirty:`eomaterials:dirty_${metal}`,
+        clean:`eomaterials:clean_${metal}`,
+        crystal:`eomaterials:${metal}_crystal`,
+        shard:`eomaterials:${metal}_shard`,
+        clump:`eomaterials:${metal}_clump`,
+        dirtyDust:`eomaterials:dirty_${metal}_dust`,
+        dust:`eomaterials:${metal}_dust`,
+    }
+})
+
 //科能粉碎
 const PulverizerOres = [
     {provider:"immersiveengineering",metals:["aluminum","nickel","silver"]},

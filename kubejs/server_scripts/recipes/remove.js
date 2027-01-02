@@ -423,5 +423,36 @@ ServerEvents.recipes(event=>{
     //occultism
     collect(press,["occultism:crushing/{metal}_dust_from_ingot"])
 
+    //倍矿中间物
+    const ores = OreLines.map(line=>line.metal)
+    collect(ores,[
+        "actuallyadditions:crushing/{metal}_ore",
+        "actuallyadditions:crushing/deepslate_{metal}_ore",
+        "create:crushing/{metal}_ore",
+        "create:crushing/deepslate_{metal}_ore",
+        "create:crushing/raw_{metal}",
+        "create:crushing/raw_{metal}_block",
+        "enderio:sag_milling/{metal}_ore",
+        "enderio:sag_milling/raw_{metal}",
+        "immersiveengineering:crusher/ore_{metal}",
+        "immersiveengineering:crusher/raw_ore_{metal}",
+        "immersiveengineering:crusher/raw_block_{metal}",
+        "integrateddynamics:squeezer/ore/raw_{metal}",
+        "integrateddynamics:mechanical_squeezer/ore/raw_{metal}",
+        "kenergyengineering:pulverizer/chain/{metal}_ore_raw",
+        "neovitae:alchemytable/corrupted_{metal}",
+        "neovitae:alchemytable/dust_{metal}",
+        "neovitae:athanor/cutting_fluids/fragments_from_ore_{metal}",
+        "neovitae:athanor/cutting_fluids/fragments_from_raw_{metal}",
+        "occultism:crushing/{metal}_dirty_dust_from_clump",
+        "occultism:crushing/{metal}_dust_from_ore",
+        "occultism:crushing/{metal}_dust_from_raw",
+        "occultism:crushing/{metal}_dust_from_raw_block",
+    ])
+    const steps = ["clump","dust","shard","slurry/dirty"]
+    const inputs = ["ore","raw_ore","raw_block"]
+    steps.forEach(step=>collect(ores,inputs.map(input=>
+        `mekanism:processing/{metal}/${step}/from_${input}`)))
+
     event.remove(legacy)
 })

@@ -49,4 +49,10 @@ ServerEvents.recipes(event=>{
         )
         .id(`${id_prefix}${metal.name}_raw_block`)
     })
+
+    //倍矿中间物
+    OreLines.forEach(line=>{
+        event.recipes.mekanism.enriching(line.dust,line.dirtyDust)
+            .id(`${id_prefix}${line.metal}_dust`)
+    })
 })

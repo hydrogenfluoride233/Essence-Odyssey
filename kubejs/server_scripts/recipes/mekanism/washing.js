@@ -9,4 +9,10 @@ ServerEvents.recipes(event=>{
             `1x kubejs:dirty_${metal.name}`
         )
         .id(`${id_prefix}${metal.name}`))
+
+    //倍矿中间物
+    OreLines.forEach(line=>{
+        event.recipes.mekanism.washing(`1x ${line.clean}`,"5x minecraft:water",`1x ${line.dirty}`)
+            .id(`${id_prefix}${line.metal}_clean`)
+    })
 })

@@ -41,4 +41,14 @@ ServerEvents.recipes(event=>{
         .perTickUsage(true)
         .id(`${id_prefix}${metal.name}_raw_block`)
     })
+
+    //倍矿中间物
+    OreLines.forEach(line=>{
+        event.recipes.mekanism.injecting(`2x ${line.crystal}`,line.oreDust,"1x mekanism:hydrogen_chloride")
+            .perTickUsage(true)
+            .id(`${id_prefix}${line.metal}_crystal`)
+        event.recipes.mekanism.injecting(line.shard,line.crystal,"1x mekanism:hydrogen_chloride")
+            .perTickUsage(true)
+            .id(`${id_prefix}${line.metal}_shard`)
+    })
 })

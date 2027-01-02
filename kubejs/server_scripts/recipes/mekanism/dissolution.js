@@ -29,11 +29,6 @@ ServerEvents.recipes(event=>{
             id:`${id_prefix}dirty_aluminum`,
         },
         {
-            output:"mekanism:dirty_iron",
-            input:"create:crushed_raw_iron",
-            id:`${id_prefix}dirty_iron`,
-        },
-        {
             output:"mekanism:dirty_gold",
             input:"create:crushed_raw_gold",
             id:`${id_prefix}dirty_gold`,
@@ -107,5 +102,12 @@ ServerEvents.recipes(event=>{
         )
         .perTickUsage(true)
         .id(`${id_prefix}${metal.name}_raw_block`)
+    })
+
+    //倍矿中间物
+    OreLines.forEach(line=>{
+        event.recipes.mekanism.dissolution(`600x ${line.dirty}`,line.oreDust,"1x mekanism:sulfuric_acid")
+            .perTickUsage(true)
+            .id(`${id_prefix}${line.metal}_dirty`)
     })
 })

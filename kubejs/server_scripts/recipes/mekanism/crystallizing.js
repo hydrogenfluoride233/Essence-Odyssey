@@ -16,4 +16,10 @@ ServerEvents.recipes(event=>{
             `200x kubejs:clean_${metal.name}`
         )
         .id(`${id_prefix}${metal.name}_ore`))
+
+    //倍矿中间物
+    OreLines.forEach(line=>{
+        event.recipes.mekanism.crystallizing(line.crystal,`200x ${line.clean}`)
+            .id(`${id_prefix}${line.metal}_crystal`)
+    })
 })

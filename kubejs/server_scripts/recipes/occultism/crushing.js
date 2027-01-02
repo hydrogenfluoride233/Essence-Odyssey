@@ -56,4 +56,14 @@ ServerEvents.recipes(event=>{
         )
         .ignoreCrushingMultiplier(true)
         .id(`${id_prefix}${metal}`))
+
+    //倍矿中间物
+    OreLines.forEach(line=>{
+        event.recipes.occultism.crushing(parseResult(`2x ${line.oreDust}`),parseInput(line.sand))
+            .ignoreCrushingMultiplier(true)
+            .id(`${id_prefix}${line.metal}_ore_dust`)
+        event.recipes.occultism.crushing(parseResult(line.dirtyDust),parseInput(line.clump))
+            .ignoreCrushingMultiplier(true)
+            .id(`${id_prefix}${line.metal}_dirty_dust`)
+    })
 })

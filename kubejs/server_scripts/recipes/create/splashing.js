@@ -44,4 +44,12 @@ ServerEvents.recipes(event=>{
             toCreateInput(recipe.input)
         )
         .id(recipe.id))
+
+    //倍矿中间物
+    OreLines.forEach(line=>{
+        const output = [`9x ${line.nugget}`]
+        if(line.wash) output.push(line.wash)
+        event.recipes.create.splashing(toCreateOutput(output),line.crushed)
+            .id(`${id_prefix}crushed_raw_${line.metal}`)
+    })
 })

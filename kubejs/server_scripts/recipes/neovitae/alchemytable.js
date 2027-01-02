@@ -30,4 +30,14 @@ ServerEvents.recipes(event=>{
             recipe.tier
         )
         .id(recipe.id))
+
+    //倍矿中间物
+    OreLines.forEach(line=>
+        event.recipes.neovitae.alchemytable(
+            `4x ${line.oreDust}`,
+            [line.crushed,"neovitae:corrupted_dust"],
+            200,
+            50,
+            3
+        ).id(`${id_prefix}corrupted_${line.metal}`))
 })

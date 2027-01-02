@@ -41,4 +41,14 @@ ServerEvents.recipes(event=>{
         .perTickUsage(true)
         .id(`${id_prefix}${metal.name}_raw_block`)
     })
+
+    //倍矿中间物
+    OreLines.forEach(line=>{
+        event.recipes.mekanism.purifying(`3x ${line.shard}`,`2x ${line.oreDust}`,"1x mekanism:oxygen")
+            .perTickUsage(true)
+            .id(`${id_prefix}${line.metal}_shard`)
+        event.recipes.mekanism.purifying(line.clump,line.shard,"1x mekanism:oxygen")
+            .perTickUsage(true)
+            .id(`${id_prefix}${line.metal}_clump`)
+    })
 })

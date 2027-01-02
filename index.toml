@@ -6434,7 +6434,7 @@ hash = "a782a6801179d1fafbbaa2fa9caff393763783195ba3e6da74ab136d9d0a1492"
 
 [[files]]
 file = "kubejs/server_scripts/data.js"
-hash = "848e8f4bf4256fbd4d0c845bd558ba6bf42515d784d5deed0aeb5abf50129ceb"
+hash = "95fd671ab00c113ee016d537d7c6cd07279e7ca3817b73b7718b9d167c4cd950"
 
 [[files]]
 file = "kubejs/server_scripts/functions.js"
@@ -6530,7 +6530,7 @@ hash = "95edec1ed52e668352de4a0de317d5c86469ce60c7c10d60ba0fdb0703a541cb"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/create/crushing.js"
-hash = "af6a11c03f566c910d1bb31d1dc64c894c8957879d2c1cc5a88d0ad9258e8911"
+hash = "d0973d2beb026771b86dc1e09adf6e942670881f33c161f93e2792bcab987c19"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/create/deploying.js"
@@ -6570,7 +6570,7 @@ hash = "60a2a0de1b8521d233a3615a755f6c66aa1540d7a03a3321fa5490eea48cbd27"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/create/splashing.js"
-hash = "3519182ff87e0b478924841d39e20d3d053af5e495925a28bfce677753311c47"
+hash = "a998e14b8daaa43aa1efca8a036d2554bfed678630f709c9895c4d23b332e80c"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/createaddition/charging.js"
@@ -6590,7 +6590,7 @@ hash = "fa3a6ce5898da71c6432d8adc9824cd00d85b8dd9aff64fcfe7d488b3c7419ff"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/enderio/sag_milling.js"
-hash = "c33ef4a678d607fef49fc239a5e0892defea4723ad2165f39b36b35021d084dd"
+hash = "76ea9a08314a9941bb77b4271ca34836a250004a413681fddc2ce10b19b261e2"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/eternal_starlight/alloy.js"
@@ -6626,7 +6626,7 @@ hash = "95dd29b8b73b748d70d700341bc5b172f66ee045a468d7b2bc758a141e0f4f57"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/immersiveengineering/crusher.js"
-hash = "8f6ceb1427244d0318bceabf0f033e64c641cedda8ba8b83fd542f96d984ab24"
+hash = "af015c9e9f989bda779e1d8083f750890a3500f58ce85675cde3305c580316e8"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/immersiveengineering/metal_press.js"
@@ -6678,7 +6678,7 @@ hash = "a5ad449f2fdb466e1ae4ad1424cbc156425dcc14fdd1a9af2142df00be6e11c7"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/kenergyengineering/pulverizer.js"
-hash = "7b1e847757c30873bb701f13805be93d04880579054c92ec3f736a8b3b7e7d89"
+hash = "4da7935126519e90864e9fea015e31d7253545cedbb6586a7acaa4599776ca12"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/lychee/block_crushing.js"
@@ -6702,23 +6702,23 @@ hash = "bdfd9ee591d0623a20e96d92f8cf1cd958cf95b1b81c14e07817c3fb7eb6ee27"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/mekanism/crushing.js"
-hash = "872ce75619005bf68a038143a4ad7bee0129abd5dde5b707d54ebe392e7780a1"
+hash = "6c8e414cebb06afd8c222a29a65cf460039b65d1c35a7fbe7c2a578529d28fa4"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/mekanism/crystallizing.js"
-hash = "6a8df9b1cb6b94724242fb74995496fae261d2ca22024cd98afa6ab33d1eae96"
+hash = "5c5ce24d65cd13921cf8ee0c610eb2d8bd6d728b410e1dbd1815c784c1efbaef"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/mekanism/dissolution.js"
-hash = "51451beaa45f347d06a8dcc23ff9a4255ab4bf82cd38c987b31bdf5aca701544"
+hash = "b81fbedc8d6cc98819dac9805fc86f54126e1594741ab3fa6fac195093fe1499"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/mekanism/enriching.js"
-hash = "f8d3d6390b780c48b5956c4a999ca0add7326b4c7e667a9daa27e7764d6cc538"
+hash = "722597302b7ca3c940413d2424acdf65bbcaf95ec8a3cad7edecb74deaca9b25"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/mekanism/injecting.js"
-hash = "a3edd74e412b4e2e27b06e7665430babec2499df0333369c3fd14ceab4520ff8"
+hash = "17a2543bd281c6dc2857a995ebc24d4e91eb720eb4bfcda9b741cc29ff60b9aa"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/mekanism/metallurgic_infusing.js"
@@ -6730,7 +6730,7 @@ hash = "57da74e922d7f818823bc0d2e92ee9237b8e3cf6ab7525f939afa91b64597caf"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/mekanism/purifying.js"
-hash = "f83cc7d25c73ccd7841173b0c583a9595b138494936704d53d17fb9b81fdb708"
+hash = "a625df63b96894b44d2bdbd0435fb2d1324493cfd84b06ff1dd78e55ab2eeb81"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/mekanism/rotary.js"
@@ -6742,7 +6742,7 @@ hash = "3157690eb069169aa61dc93e82f8b3c09c900e5c995026b3163db6698a5d57f9"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/mekanism/washing.js"
-hash = "baf4c8a5d536400ec05e9f3e5839df495299cd98ca2563947f439f4561ebd042"
+hash = "6d87bf96e0e61f95fed262ec39f1b5318ae7a6ec7d3ea13f0324c2a56c6536c8"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/mekmm/lathe.js"
@@ -6778,11 +6778,15 @@ hash = "c1d155152efff02464322ab9f5febacf71de90bfb340f5fcfe41c460e35d6009"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/neovitae/alchemytable.js"
-hash = "d1042514686de0a961d8d3182e8cd43879da97749b95a2683c72e9c97a974992"
+hash = "628e481e1f0595a8b2c3b03ae79576a4969c4e061d9f9f47b81706a3b1806a94"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/neovitae/ara_vitae.js"
 hash = "d993ad8814b3f9ee2042a1927c97bea65c1c7abb18e0dea73974eb19ec2d85a7"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/neovitae/athanor.js"
+hash = "45de3c88d6484dd1d3743616acce4977402a6d4bdd87833ce162197e2eccfb6c"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/neovitae/hellfire_forge.js"
@@ -6794,7 +6798,7 @@ hash = "6f4b3eb0d39e6a02effc56ec0f2ac8fa6f392dc0c8f325c153e2e55ba172bac4"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/occultism/crushing.js"
-hash = "c9d8f91d79a7278f8586d96b87abe3dc9f502de00d6922f1109b0273c46363c3"
+hash = "1daffdd416337ae91fc290fc7fcb2ce1d22b60630ef7b0223252e793f649f047"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/occultism/crystallize.js"
@@ -6850,7 +6854,7 @@ hash = "b2b4dbd3f23a7dd161c3be9dc3eb2f228de338fc13b0d470d6ce32358ab2edab"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/remove.js"
-hash = "249d30fe571d69a23da5e9460c807806f849e8d6d7f6ed659d4bb5595483b413"
+hash = "452347fb15c8f2e94004cc97aec31d35769015279a4fef67d8073358721500c9"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/replace_input.js"
