@@ -29,13 +29,4 @@ ServerEvents.recipes(event=>{
         event.custom(json)
         .id(recipe.id)
     })
-
-    //倍矿中间物
-    OreLines.forEach(line=>
-        event.recipes.immersiveengineering.squeezer(
-            toIngredientWithSize(line.crushed),
-            3200,
-            Fluid.getEmpty(),
-            toTagOutput(`2x ${line.sand}`)
-        ).id(`${id_prefix}${line.metal}_sand`))
 })

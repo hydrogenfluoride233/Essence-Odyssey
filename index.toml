@@ -6626,7 +6626,7 @@ hash = "78d8da3ca24b3bfb947d1827f6cc59373de5a46ee31f071bb1eb838c0d2368ca"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/immersiveengineering/bottling_machine.js"
-hash = "95dd29b8b73b748d70d700341bc5b172f66ee045a468d7b2bc758a141e0f4f57"
+hash = "de1ba968021ff6d090bfe038a6d1ee2638a1565bc556072c2aeacbda8ce5f0d2"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/immersiveengineering/crusher.js"
@@ -6646,7 +6646,7 @@ hash = "8501b13fc267d5f48f2643eadced6c137fefc2d0e715cc12b3626d9635d5acb0"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/immersiveengineering/squeezer.js"
-hash = "3576001d56382552b8059db6949533107b1338f67812828f71a8fcae2c9e3d48"
+hash = "312a1ba0082f65892749e477284c4dcf5dbbdb49e798538d95cdc07290944638"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/immersivepetroleum/distillation.js"
