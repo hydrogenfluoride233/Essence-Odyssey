@@ -4,16 +4,6 @@ ServerEvents.recipes(event=>{
 
     const recipes = [
         {
-            output:"kubejs:osmium_sheet",
-            input:"mekanism:ingot_osmium",
-            id:`${id_prefix}osmium_sheet`,
-        },
-        {
-            output:"kubejs:tin_sheet",
-            input:"mekanism:ingot_tin",
-            id:`${id_prefix}tin_sheet`,
-        },
-        {
             output:"kubejs:iesnium_sheet",
             input:"occultism:iesnium_ingot",
             id:`${id_prefix}iesnium_sheet`,
@@ -28,4 +18,12 @@ ServerEvents.recipes(event=>{
             recipe.input
         )
         .id(recipe.id))
+
+    //金属
+    BasicMetals.forEach(metal=>
+        event.recipes.create.pressing(
+            `eomaterials:${metal}_plate`,
+            toCreateInput(`#c:ingots/${metal}`)
+        )
+        .id(`${id_prefix}${metal}_sheet`))
 })

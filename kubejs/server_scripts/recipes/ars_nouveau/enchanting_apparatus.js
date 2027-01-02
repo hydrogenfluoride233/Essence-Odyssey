@@ -45,10 +45,10 @@ ServerEvents.recipes(event=>{
         },
         {
             extra_input:[
-                "createaddition:gold_rod",
-                "createaddition:gold_rod",
-                "createaddition:gold_rod",
-                "createaddition:gold_rod",
+                "#c:rods/gold",
+                "#c:rods/gold",
+                "#c:rods/gold",
+                "#c:rods/gold",
             ],
             main_input:"ars_nouveau:source_gem_block",
             output:"ars_nouveau:relay",
@@ -154,13 +154,13 @@ ServerEvents.recipes(event=>{
         {
             extra_input:[
                 "immersiveengineering:plate_duroplast",
-                "industrialforegoing:gold_gear",
+                "#c:gears/gold",
                 "kubejs:empowered_emeradic_crystal_dust",
                 "aether:quicksoil_glass",
                 "#pneumaticcraft:smooth_plastic_bricks",
                 "aether:quicksoil_glass",
                 "kubejs:empowered_emeradic_crystal_dust",
-                "industrialforegoing:gold_gear",
+                "#c:gears/gold",
             ],
             main_input:"starbunclemania:fluid_jar",
             output:"starbunclemania:source_condenser",

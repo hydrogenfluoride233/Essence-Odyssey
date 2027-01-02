@@ -8,16 +8,6 @@ ServerEvents.recipes(event=>{
             input:"minecraft:netherite_ingot",
             id:`${id_prefix}netherite`,
         },
-        {
-            output:"2x immersiveengineering:stick_iron",
-            input:"minecraft:iron_ingot",
-            id:`${id_prefix}iron`,
-        },
-        {
-            output:"2x createaddition:copper_rod",
-            input:"minecraft:copper_ingot",
-            id:`${id_prefix}copper`,
-        },
     ]
 
     checkRecipe(recipes,Required)
@@ -28,4 +18,12 @@ ServerEvents.recipes(event=>{
             recipe.input
         )
         .id(recipe.id))
+
+    //金属
+    FactoryMetals.forEach(metal=>
+        event.recipes.mekmm.lathe(
+            `2x eomaterials:${metal}_rod`,
+            `#c:ingots/${metal}`
+        )
+        .id(`${id_prefix}${metal}`))
 })

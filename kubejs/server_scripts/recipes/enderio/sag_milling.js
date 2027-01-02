@@ -42,6 +42,8 @@ ServerEvents.recipes(event=>{
         .bonus(SagMillBonus.CHANCE_ONLY)
         .id(`kubejs:enderio/sag_milling/${metal.name}_raw`)
 
+        if(FactoryMetals.includes(metal.name)) return
+
         event.recipes.enderio.sag_milling(
             metal.dust,
             metal.ingot
@@ -72,4 +74,14 @@ ServerEvents.recipes(event=>{
             SagMillBonus.NONE
         )
         .id(`${id_prefix}${crystal.id}`))
+
+    //金属
+    CompressorMetals.forEach(metal=>
+        event.recipes.enderio.sag_milling(
+            `eomaterials:${metal}_dust`,
+            `#c:ingots/${metal}`,
+            2400,
+            SagMillBonus.NONE
+        )
+        .id(`${id_prefix}${metal}_ingot`))
 })

@@ -11,13 +11,6 @@ ServerEvents.recipes(event=>{
             id:`${id_prefix}iesnium`,
         },
         {
-            output:"pneumaticcraft:compressed_iron_gear",
-            input:"4x pneumaticcraft:ingot_iron_compressed",
-            mold:"immersiveengineering:mold_gear",
-            time:2400,
-            id:`${id_prefix}compressed_iron`,
-        },
-        {
             output:"industrialforegoing:diamond_gear",
             input:"4x minecraft:diamond",
             mold:"immersiveengineering:mold_gear",
@@ -36,4 +29,18 @@ ServerEvents.recipes(event=>{
             recipe.time
         )
         .id(recipe.id))
+
+    //金属
+    PressMetals.forEach(metal=>{
+        const tag = Ingredient.tagKeyOf(Ingredient.of(`#c:ingots/${metal}`))
+
+        MetalForms.forEach(part=>
+            event.recipes.immersiveengineering.metal_press(
+                toTagOutput(`${part.output}x eomaterials:${metal}_${part.form}`),
+                IngredientWithSizeJS.ofTag(tag,part.input),
+                `immersiveengineering:mold_${part.mold}`,
+                2400
+            )
+            .id(`${id_prefix}${metal}_${part.suffix}`))
+    })
 })

@@ -84,7 +84,7 @@ ServerEvents.recipes(event=>{
             output:"create:empty_blaze_burner",
             pattern:["ABA","BCB","ABA"],
             key:{
-                A:"immersiveengineering:stick_iron",
+                A:"#c:rods/iron",
                 B:"ars_nouveau:fire_essence",
                 C:"minecraft:netherrack",
             },
@@ -142,7 +142,7 @@ ServerEvents.recipes(event=>{
         {
             output:"8x immersiveengineering:fluid_pipe",
             pattern:["AAA","ABA","AAA"],
-            key:{A:"create:fluid_pipe",B:"kubejs:steel_gear"},
+            key:{A:"create:fluid_pipe",B:"#c:gears/steel"},
         },//流体管道
         {
             output:'immersiveengineering:blueprint[immersiveengineering:blueprint="pcb"]',
@@ -185,7 +185,7 @@ ServerEvents.recipes(event=>{
             pattern:["ABA","BCB","ABA"],
             key:{
                 A:"pneumaticcraft:turbine_rotor",
-                B:"immersiveengineering:plate_steel",
+                B:"#c:plates/steel",
                 C:"mekanism:alloy_atomic",
             },
         },

@@ -339,4 +339,85 @@ ServerEvents.recipes(event=>{
     ]
 
     event.remove(recipes)
+
+    //金属
+    const legacy = []
+    const collect = (metals,paths)=>{
+        metals.forEach(metal=>paths.forEach(path=>{
+            legacy.push({id:path.replace("{metal}",metal)})
+        }))
+    }
+
+    //create
+    collect(["brass","copper","gold","iron"],["create:pressing/{metal}_ingot"])
+    collect(["aluminum","constantan","electrum","lead","nickel","silver","uranium"],[
+        "create:pressing/compat/immersiveengineering/plate_{metal}",
+    ])
+
+    //createaddition
+    collect(["electrum","zinc"],["createaddition:pressing/{metal}_ingot"])
+    collect(["copper","electrum","gold","iron"],[
+        "createaddition:rolling/{metal}_ingot",
+        "createaddition:rolling/{metal}_plate",
+    ])
+    collect(["brass"],["createaddition:rolling/{metal}_rod"])
+    collect(["aluminum"],["createaddition:compat/immersiveengineering/rolling/{metal}_ingot"])
+    collect(["aluminum","lead"],["createaddition:compat/immersiveengineering/rolling/{metal}_plate"])
+
+    //createdeco
+    collect(["zinc"],["createdeco:pressing/{metal}_sheet"])
+
+    //enderio
+    collect(["aluminum","copper","gold","iron","lead","osmium","tin","uranium"],[
+        "enderio:sag_milling/{metal}",
+    ])
+
+    //immersiveengineering
+    const press = BasicMetals.concat(["steel","uranium"])
+    collect(press,[
+        "immersiveengineering:crusher/ingot_{metal}",
+        "immersiveengineering:metalpress/plate_{metal}",
+        "immersiveengineering:metalpress/rod_{metal}",
+        "immersiveengineering:metalpress/wire_{metal}",
+        "immersiveengineering:metalpress/gear_{metal}",
+    ])
+
+    //kenergyengineering
+    collect(["chlorium","copper","gold","iron","mushrium","nickel","powered_tin","tin"],[
+        "kenergyengineering:compressor/{metal}_plate",
+        "kenergyengineering:compressor/{metal}_rod",
+        "kenergyengineering:compressor/{metal}_wire",
+        "kenergyengineering:compressor/{metal}_gear",
+        "kenergyengineering:pulverizer/metal/{metal}_dust",
+        "kenergyengineering:vanilla/material/{metal}_gear",
+    ])
+    collect(["aluminum","electrum","lead","steel"],[
+        "kenergyengineering:compat/immersiveengineering/compressor/wire_{metal}",
+    ])
+    collect(["aluminum","lead","silver","uranium"],[
+        "kenergyengineering:pulverizer/chain/{metal}_ingot_dust_immersiveengineering",
+    ])
+    collect(["lead","osmium","uranium"],[
+        "kenergyengineering:pulverizer/chain/{metal}_ingot_dust_mekanism",
+    ])
+
+    //mekanism
+    collect(["bronze","copper","gold","iron","lead","osmium","tin","uranium"],[
+        "mekanism:processing/{metal}/dust/from_ingot",
+    ])
+    collect(["steel"],["mekanism:processing/{metal}/ingot_to_dust"])
+
+    //mekanism_extras
+    collect(["naquadah"],["mekanism_extras:processing/{metal}/dust/from_ingot"])
+
+    //mekmm
+    collect(["silver"],["mekmm:processing/{metal}/dust/from_ingot"])
+    collect(["brass","copper","electrum","gold"],["mekmm:compat/createaddition/lathe/{metal}_rod"])
+    collect(["aluminum","steel"],["mekmm:compat/immersiveengineering/lathe/{metal}_stick"])
+    collect(["aluminum","copper","lead","steel"],["mekmm:compat/immersiveengineering/rolling_mill/{metal}_wire"])
+
+    //occultism
+    collect(press,["occultism:crushing/{metal}_dust_from_ingot"])
+
+    event.remove(legacy)
 })

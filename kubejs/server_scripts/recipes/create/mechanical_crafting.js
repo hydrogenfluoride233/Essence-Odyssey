@@ -74,7 +74,7 @@ ServerEvents.recipes(event=>{
             pattern:["ABA","BCB","ABA"],
             key:{
                 A:"kubejs:perditio_essence",
-                B:"mekanism:dust_steel",
+                B:"#c:dusts/steel",
                 C:"cataclysm:stone_tiles",
             },
             id:`${id_prefix}cokebrick`,

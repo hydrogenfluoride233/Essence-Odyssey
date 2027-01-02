@@ -63,7 +63,7 @@ ServerEvents.recipes(event=>{
             id:`${id_prefix}packaged_tree_beacon`,
         },
         {
-            output:"mekanism:dust_steel",
+            output:"eomaterials:steel_dust",
             input:"mekanism:ingot_steel",
             aura:10000,
             time:100,

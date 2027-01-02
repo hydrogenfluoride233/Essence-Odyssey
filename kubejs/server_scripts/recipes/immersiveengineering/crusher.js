@@ -23,4 +23,13 @@ ServerEvents.recipes(event=>{
             3200
         )
         .id(`${id_prefix}${crystal.id}`))
+
+    //金属
+    PressMetals.forEach(metal=>
+        event.recipes.immersiveengineering.crusher(
+            toTagOutput(`eomaterials:${metal}_dust`),
+            `#c:ingots/${metal}`,
+            3000
+        )
+        .id(`${id_prefix}${metal}`))
 })

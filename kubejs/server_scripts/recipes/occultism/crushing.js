@@ -47,4 +47,13 @@ ServerEvents.recipes(event=>{
         )
         .ignoreCrushingMultiplier(true)
         .id(`${id_prefix}${crystal.id}`))
+
+    //金属
+    CompressorMetals.forEach(metal=>
+        event.recipes.occultism.crushing(
+            parseResult(`eomaterials:${metal}_dust`),
+            parseInput(`#c:ingots/${metal}`)
+        )
+        .ignoreCrushingMultiplier(true)
+        .id(`${id_prefix}${metal}`))
 })

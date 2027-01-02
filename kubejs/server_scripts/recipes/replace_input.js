@@ -116,7 +116,7 @@ ServerEvents.recipes(event=>{
         {
             id:"mekanism:structural_glass",
             from:"#c:ingots/steel",
-            to:"mekanism:dust_steel"
+            to:"#c:dusts/steel"
         },
         {
             id:"mekanism:robit",

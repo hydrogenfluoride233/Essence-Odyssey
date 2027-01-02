@@ -53,6 +53,35 @@ const SecondaryAspects = [
     {id:"permutatio", from:["perditio","ordo"    ]},
 ]
 
+//金属成形
+const BasicMetals = [
+    "iron",
+    "copper",
+    "gold",
+    "silver",
+    "tin",
+    "lead",
+    "nickel",
+    "aluminum",
+    "zinc",
+    "osmium",
+    "bronze",
+    "brass",
+    "constantan",
+    "electrum",
+]
+
+const PressMetals = BasicMetals.concat(["steel","compressed_iron","uranium"])
+const CompressorMetals = PressMetals.concat(["chlorium","mushrium","powered_tin"])
+const FactoryMetals = CompressorMetals.concat(["naquadah"])
+
+const MetalForms = [
+    {form:"plate",suffix:"sheet",input:1,output:1,mold:"plate",mould:"plate"},
+    {form:"rod",suffix:"rod",input:1,output:2,mold:"rod",mould:"rod"},
+    {form:"wire",suffix:"wire",input:1,output:2,mold:"wire",mould:"string"},
+    {form:"gear",suffix:"gear",input:4,output:1,mold:"gear",mould:"gear"},
+]
+
 //矿石处理
 const MetalConfig = [
     {

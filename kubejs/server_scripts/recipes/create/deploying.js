@@ -59,7 +59,7 @@ ServerEvents.recipes(event=>{
         },
         {
             output:"appliedcreate:advanced_stress_circuit_board",
-            input:["create:brass_sheet","ae2:printed_calculation_processor"],
+            input:["#c:plates/brass","ae2:printed_calculation_processor"],
             consume_template:true,
             id:`${id_prefix}advanced_stress_circuit_board`,
         },

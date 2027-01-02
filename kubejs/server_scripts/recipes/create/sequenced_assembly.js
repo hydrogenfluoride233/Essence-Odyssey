@@ -80,7 +80,7 @@ ServerEvents.recipes(event=>{
     ).id("kubejs:create/sequenced_assembly/printed_circuit_board")
 
     event.recipes.create.sequenced_assembly(
-        "immersiveengineering:plate_steel",
+        "eomaterials:steel_plate",
         "mekanism:ingot_steel",
         [
             event.recipes.create.deploying(
@@ -96,23 +96,23 @@ ServerEvents.recipes(event=>{
     ).id("kubejs:create/sequenced_assembly/plate_steel")
 
     event.recipes.create.sequenced_assembly(
-        "immersiveengineering:stick_steel",
-        "immersiveengineering:plate_steel",
+        "eomaterials:steel_rod",
+        "eomaterials:steel_plate",
         [
             event.recipes.create.filling(
-                "immersiveengineering:plate_steel",
-                ["immersiveengineering:plate_steel", toFluidStack("500x minecraft:lava")]
+                "eomaterials:steel_plate",
+                ["eomaterials:steel_plate", toFluidStack("500x minecraft:lava")]
             ),
             event.recipes.create.deploying(
-                "immersiveengineering:plate_steel",
-                ["immersiveengineering:plate_steel", "immersiveengineering:mold_rod"]
+                "eomaterials:steel_plate",
+                ["eomaterials:steel_plate", "immersiveengineering:mold_rod"]
             ).keepHeldItem(),
             event.recipes.create.pressing(
-                "immersiveengineering:plate_steel",
-                "immersiveengineering:plate_steel"
+                "eomaterials:steel_plate",
+                "eomaterials:steel_plate"
             )
         ],
-        "immersiveengineering:plate_steel",1
+        "eomaterials:steel_plate",1
     ).id("kubejs:create/sequenced_assembly/stick_steel")
 
     //处理器序列组装

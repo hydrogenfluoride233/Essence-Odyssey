@@ -27,6 +27,8 @@ ServerEvents.recipes(event=>{
         )
         .id(`${id_prefix}${metal.name}_dirty_dust`)
 
+        if(FactoryMetals.includes(metal.name)) return
+
         event.recipes.mekanism.crushing(
             metal.dust,
             metal.ingot
@@ -41,4 +43,12 @@ ServerEvents.recipes(event=>{
             `actuallyadditions:empowered_${crystal.id}_crystal`
         )
         .id(`${id_prefix}${crystal.id}`))
+
+    //金属
+    FactoryMetals.forEach(metal=>
+        event.recipes.mekanism.crushing(
+            `eomaterials:${metal}_dust`,
+            `#c:ingots/${metal}`
+        )
+        .id(`${id_prefix}${metal}_dust`))
 })
